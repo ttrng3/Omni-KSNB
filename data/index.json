@@ -1,11 +1,11 @@
 {
- "generatedUtc": "2026-11-15T06:10:06Z",
- "asof": "15/11/2026",
+ "generatedUtc": "2026-12-01T06:20:52Z",
+ "asof": "01/12/2026",
  "periods": [
   {
    "id": "2026-11",
    "label": "Tháng 11/2026",
-   "asOf": "15/11/2026"
+   "asOf": "01/12/2026"
   },
   {
    "id": "2026-10",
@@ -74,9 +74,9 @@
    },
    {
     "m": "T7/26",
-    "cash": 33807606624,
-    "net": -5068724406,
-    "plan": true
+    "cash": 29920000000,
+    "net": null,
+    "plan": false
    }
   ],
   "MOM_CASH": [
@@ -120,13 +120,12 @@
    },
    {
     "m": "T7/26",
-    "cash": 33807606624,
-    "net": -5068724406,
-    "plan": true,
-    "note": "Ước tính theo kế hoạch — TCKT chưa phát hành số thực tế"
+    "cash": 29920000000,
+    "net": null,
+    "note": "SỐ THỰC TẾ, quan sát được ngày 17/11/2026 qua ảnh chụp báo cáo dòng tiền tháng 7/2026 trong thư mục Drive 09 TCKT: số dư tiền 4,92 tỷ đ cộng tiền gửi tiết kiệm 25 tỷ đ. Số làm tròn theo báo cáo, không có số đến đơn vị đồng. Cột dòng tiền thực chất để TRỐNG vì báo cáo không có tổng thu và tổng chi tháng 7."
    }
   ],
-  "MOM_CASH_NOTE": "Cột T7/26 là ƯỚC TÍNH: tiền thực tế 30/06 (38.876.331.030 đ) cộng dòng tiền thực chất theo kế hoạch T7 (−5.068.724.406 đ). Bản thân file kế hoạch ghi 33.514.597.824 đ, thấp hơn 293.008.800 đ, vì kế hoạch cuốn chiếu từ số dư KẾ HOẠCH cuối tháng 6 (8.539.012.230 đ) chứ không phải số THỰC TẾ (8.876.331.030 đ). Cả hai đều là ước tính, chưa kiểm chứng.",
+  "MOM_CASH_NOTE": "Cột T7/26 nay là SỐ THỰC TẾ, thay cho ước tính kế hoạch mà trang này mang suốt bốn kỳ. Nguồn: ảnh chụp báo cáo dòng tiền tháng 7/2026 của P.TCKT, xuất hiện trong thư mục Drive 09 TCKT ngày 17/11/2026 — tiền 4,92 tỷ đ cộng tiết kiệm 25 tỷ đ, tổng khoảng 29,92 tỷ đ tại 31/07/2026. Số này THẤP HƠN ước tính kế hoạch cũ (33.807.606.624 đ) khoảng 3,89 tỷ đ, và thấp hơn cả số dư kế hoạch trong file kế hoạch (33.514.597.824 đ) khoảng 3,59 tỷ đ; tức cả hai ước tính trước đây đều lạc quan hơn thực tế. Hai giới hạn phải đọc kèm: (1) số chỉ làm tròn đến 10 triệu đ vì chỉ đọc được qua ảnh chụp, nên mức giảm 8.956.331.030 đ và tỷ lệ −23,0% là xấp xỉ; (2) cột dòng tiền thực chất T7 để TRỐNG vì báo cáo không có tổng thu và tổng chi, nên mốc dòng tiền thực chất gần nhất vẫn là tháng 6/2026. Các tháng T8, T9, T10 và T11/2026 vẫn không có số dư tiền thực tế nào.",
   "MOM": [
    {
     "m": "T1/26",
@@ -206,8 +205,8 @@
   ],
   "MOM_CALLOUT": {
    "level": "red",
-   "head": "Chuỗi PnL đứt hai kỳ liền: cả T9 và T10 đều không có báo cáo, nên phát hiện chi phí nhân sự vượt ngưỡng của tháng 8 bước sang kỳ giám sát thứ ba mà vẫn không có tháng nào để đối chứng",
-   "body": "Tính đến 15/11/2026, PnL kỳ T9/2026 quá hạn 31 ngày (hạn 15/10) và PnL kỳ T10/2026 đến hạn đúng ngày chốt 15/11 mà chưa nhận được; không kỳ nào được phát hành qua bất kỳ kênh nào quan sát được, nên hai cột T9/26 và T10/26 trong chuỗi đều TRỐNG. Điểm dữ liệu thực tế gần nhất vẫn là tháng 8/2026, công bố 16/09 — nay đã 60 ngày. Hệ quả giám sát rất cụ thể: phát hiện nặng nhất của kỳ tháng 9 — chi phí nhân sự tháng 8 chiếm 71,52% doanh thu, vượt ngưỡng cảnh báo 65%, kéo biên LNTT từ 41,25% (T7) xuống 23,30% (T8) — đến nay VẪN không thể kết luận là biến động một lần hay xu hướng, vì không có tháng thứ ba để so sánh. Báo cáo chi phí lương tháng 10 phát hành 05/11 có cho biết chi phí nhân sự theo kênh báo cáo lương giảm từ khoảng 7,097 tỷ đ (T9) xuống khoảng 6,744 tỷ đ (T10), nhưng đó là kênh khác phạm vi tài khoản so với PnL — chênh lệch cùng loại ở tháng 7 là 937.506.440 đ — và không có doanh thu T9/T10 để tính tỷ lệ, nên không thay thế được PnL. Yêu cầu TCKT giải trình cơ cấu chi phí nhân sự tháng 8 (hạn 23/09/2026) cũng chưa có văn bản phản hồi, tức đã quá hạn 53 ngày. Mọi số liệu tiền và thanh khoản trong trang này vẫn neo ở mốc 30/06/2026, nay đã cũ 138 ngày."
+   "head": "Chuỗi PnL đứt ba kỳ liền (T9, T10 và nay T11 đang đếm), trong khi chuỗi tiền vừa có điểm thực tế đầu tiên sau năm tháng — và điểm đó thấp hơn mọi ước tính trước đó",
+   "body": "Tính đến 01/12/2026, PnL kỳ T9/2026 quá hạn 47 ngày (hạn 15/10), PnL kỳ T10/2026 quá hạn 16 ngày (hạn 15/11), và PnL kỳ T11/2026 đến hạn 15/12; không kỳ nào được phát hành qua bất kỳ kênh nào quan sát được, nên các cột T9/26 và T10/26 trong chuỗi vẫn TRỐNG. Điểm dữ liệu PnL thực tế gần nhất vẫn là tháng 8/2026, công bố 16/09 — nay đã 76 ngày. Hệ quả giám sát không đổi và nặng thêm: phát hiện chi phí nhân sự tháng 8 chiếm 71,52% doanh thu, vượt ngưỡng cảnh báo 65%, kéo biên LNTT từ 41,25% (T7) xuống 23,30% (T8), bước sang kỳ giám sát thứ tư mà vẫn không có tháng thứ ba để kết luận là biến động một lần hay xu hướng. Ngược lại, chuỗi TIỀN có thay đổi lớn trong kỳ: cột T7/26 chuyển từ ước tính kế hoạch sang số thực tế ~29,92 tỷ đ, nhờ một ảnh chụp báo cáo dòng tiền T7 xuất hiện trong thư mục Drive ngày 17/11/2026, tức 102 ngày sau hạn phát hành. Số thực tế này thấp hơn ước tính cũ khoảng 3,89 tỷ đ và cho thấy tiền sẵn có giảm 23,0% chỉ trong tháng 7, với nguyên nhân được chính báo cáo nêu: cả hai CĐT không thanh toán đồng phí DVVH nào trong tháng. Tính trên mốc thực tế đó, số tháng cầm cự gồm thuế và capex là ~3,09 tháng, sát ngưỡng ĐỎ dưới 3 tháng — và khoảng 6,3 tỷ đ thuế đã gia hạn sẽ đáo hạn vào 21/12 và 30/12/2026. Mốc tiền duy nhất có được đã cũ 123 ngày, nên không có cách nào đánh giá khả năng chi trả khoản đó từ dữ liệu hiện có."
   }
  },
  "pages": "https://ttrng3.github.io/Ops-Dashboard/",

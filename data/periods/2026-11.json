@@ -1,91 +1,91 @@
 {
  "id": "2026-11",
  "label": "Tháng 11/2026",
- "asOf": "15/11/2026",
- "scan": "02/11/2026 – 15/11/2026 (cập nhật giữa kỳ tháng 11) · quét HAI kênh: hộp thư Outlook PTGĐ TT và thư mục Drive 09 TCKT, kiểm tra thêm nhóm chat Teams — KHÔNG có báo cáo tài chính định kỳ nào ở bất kỳ kênh nào. Toàn bộ số liệu mới của kỳ đến từ hộp thư Outlook: phản hồi của CĐT trong chuỗi ngân sách Q4 (02/11), báo cáo chi phí lương tháng 10 của P.HCNS (05/11), quyết định ban hành ma trận phân quyền phê duyệt (06/11) và công văn đòi nợ lần hai của đối tác môi giới (04/11). Thư mục Drive 09 TCKT không có file mới nào sau 25/09/2026.",
+ "asOf": "01/12/2026",
+ "scan": "16/11/2026 – 01/12/2026 (bản chốt kỳ tháng 11) · quét HAI kênh: hộp thư Outlook PTGĐ TT và thư mục Drive 09 TCKT (phân giải theo folderId), kiểm tra thêm Teams — KHÔNG có báo cáo tài chính định kỳ nào được phát hành trong cửa sổ. Nguồn số liệu MỚI DUY NHẤT của kỳ đến từ thư mục Drive 09 TCKT, không phải hộp thư: hai tệp ảnh tạo ngày 17/11/2026, một là ảnh chụp BÁO CÁO DÒNG TIỀN THÁNG 7/2026 của P.TCKT (nguồn của toàn bộ số tiền thực tế 31/07 và các mốc gia hạn thuế), một là ảnh chụp trao đổi kèm Đề nghị thanh toán thuế TNDN tạm tính Q2/2026 số tiền 2.000.000.000 đ. Từ hộp thư Outlook có ba mốc kiểm soát mới nhưng không có số tài chính định kỳ: đề nghị thanh toán thuế GTGT tháng 10 (19/11), báo cáo họp giao ban tháng 11 phát hành 17/11 (nội dung nằm sau một đường dẫn, chưa đọc được), và email P.TCKT ngày 27/11 triển khai rà soát danh mục hợp đồng và thẩm định giá NCC với hạn phản hồi 03/12/2026. Nhóm chat Teams: không có kết quả nào cho các từ khóa báo cáo tài chính trong cửa sổ.",
  "verdict": {
   "level": "red",
-  "head": "HAI KỲ LIỀN KHÔNG CÓ PnL VÀ 16/18 BÁO CÁO ĐÃ ĐẾN HẠN VẪN CHƯA NHẬN, DÒNG CŨ NHẤT QUÁ HẠN 100 NGÀY — NHƯNG KỲ NÀY CÓ HAI CHỐT KIỂM SOÁT THỰC SỰ ĐƯỢC ĐÓNG: PHỤ LỤC 05 PHÍ DVVH Q3 (40,25 TỶ Đ) ĐÃ KÝ VÀ PHÊ DUYỆT, VÀ CƠ CHẾ “IM LẶNG LÀ ĐỒNG THUẬN” ĐÃ KHÔNG THÀNH LẬP VÌ CĐT CÓ PHẢN HỒI",
-  "body": "Về tuân thủ, tình hình tiếp tục xấu: PnL kỳ T9 nay quá hạn 31 ngày, PnL kỳ T10 đến hạn đúng ngày chốt 15/11 và chưa nhận được, hai báo cáo dòng tiền kỳ T10 (hạn 07/11) quá hạn 8 ngày. Tổng cộng 16/18 báo cáo đã đến hạn ở trạng thái CHƯA NHẬN (kỳ trước 13/15), dòng cũ nhất quá hạn 100 ngày. Mốc số liệu tiền thực tế vẫn là 30/06/2026 — nay đã cũ 138 ngày, tức khoảng 4,5 tháng. Hai yêu cầu giải trình gửi TCKT hạn 23/09 đã quá hạn 53 ngày mà chưa có văn bản phản hồi. Nhưng đây là kỳ đầu tiên sau nhiều kỳ có tiến triển kiểm soát thật. Thứ nhất, thư KTT ngày 02/11 xác nhận hai bên ĐÃ KÝ Phụ lục số 05 điều chỉnh phí DVVH Q3/2026 và phụ lục này đã được phê duyệt — khép lại cảnh báo treo 83 ngày về một khoản doanh thu 40.253.699.290 đ trước VAT không có dấu vết phê duyệt; phần còn mở chỉ là đã THỰC THU được bao nhiêu, điều mà không có báo cáo dòng tiền nào để kiểm chứng. Thứ hai, cơ chế chốt số liệu bằng im lặng áp lên điều chỉnh doanh thu 11.142.346.998 đ đã KHÔNG thành lập: KT trưởng phía CĐT phản hồi ngày 02/11, hai ngày sau mốc 31/10, và nêu hai điểm chưa đồng ý — cơ chế giữ lại 10% ngân sách cộng thuế TNDN cần có quyết định ở cấp Tập đoàn, và tỷ lệ phân bổ chi phí khối Back 50:50 chưa phản ánh đúng khối lượng thực tế. Hệ quả: khoản điều chỉnh 11,14 tỷ đ không bị chốt bằng im lặng, nhưng cũng chưa được chốt bằng gì cả — Phụ lục số 06 cho Q4 đến ngày chốt vẫn ở dạng dự thảo. Phát hiện mới nặng nhất của kỳ nằm ở chỗ khác: báo cáo chi phí lương tháng 10 được PHÊ DUYỆT trong cùng ngày phát hành 05/11, trong khi chính email đó chứa hai bản diễn giải mâu thuẫn nhau về cùng một tháng và dòng “Tổng” của bảng kê chi tiền bỏ sót 17.560.796 đ."
+  "head": "KỲ NÀY LẦN ĐẦU SAU NĂM THÁNG CÓ SỐ TIỀN THỰC TẾ — VÀ SỐ ĐÓ XẤU: TIỀN SẴN CÓ 31/07/2026 CHỈ ~29,92 TỶ Đ, GIẢM 8,96 TỶ Đ (−23,0%) TRONG MỘT THÁNG VÀ THẤP HƠN KẾ HOẠCH 3,89 TỶ Đ, KÉO SỐ THÁNG CẦM CỰ GỒM THUẾ & CAPEX XUỐNG ~3,09 THÁNG, SÁT NGƯỠNG ĐỎ. ĐÁNG LO NGANG VỚI CON SỐ LÀ CÁCH NÓ ĐẾN: QUA MỘT ẢNH CHỤP TRONG THƯ MỤC DRIVE, KHÔNG QUA BẤT KỲ KÊNH BÁO CÁO CÓ CAM KẾT NÀO, SAU 102 NGÀY. TUÂN THỦ VẪN 17/20 CHƯA NHẬN, DÒNG CŨ NHẤT QUÁ HẠN 116 NGÀY",
+  "body": "Ba việc của kỳ này phải đọc cùng nhau. THỨ NHẤT — số liệu: báo cáo dòng tiền tháng 7/2026 của P.TCKT xuất hiện ngày 17/11/2026 dưới dạng ảnh chụp trong thư mục Drive 09 TCKT. Nó cho mốc tiền thực tế đầu tiên sau 30/06/2026: số dư tiền 4,92 tỷ đ cộng tiền gửi tiết kiệm 25 tỷ đ, tổng ~29,92 tỷ đ tại 31/07/2026. So 30/06 (38.876.331.030 đ) là giảm 8.956.331.030 đ, −23,0%; so cột kế hoạch 31/07 (~33.807.606.624 đ) là hụt ~3,89 tỷ đ, và phần hụt nằm trọn ở tiền gửi ngân hàng (~4,92 tỷ đ so với kế hoạch 8.470.287.824 đ) chứ không ở sổ tiết kiệm. Tính lại trên số thực tế này: cầm cự theo chi lõi ~4,29 tháng, gồm thuế và capex ~3,09 tháng — ngưỡng ĐỎ là dưới 3 tháng. Báo cáo cũng xác nhận nguyên nhân mà ba kỳ trước chỉ nêu được như giả thuyết: trong tháng 7 cả hai CĐT không thanh toán bất kỳ khoản phí DVVH nào. THỨ HAI — kênh phát hành: hộp thư PTGĐ TT KHÔNG có email nào mang báo cáo dòng tiền kể từ 04/05/2026, và chính báo cáo T7 nói rằng nó 'đã gửi các anh trước đó'. Nghĩa là báo cáo tài chính định kỳ đang được phát hành qua một kênh KSNB không quan sát được, và KSNB chỉ thấy nó một cách tình cờ sau 102 ngày. Hệ quả hai chiều: con số 17/20 chưa nhận là tính theo kênh quan sát được, nên có thể thấp hơn số thực sự chưa phát hành; nhưng đồng thời không có kênh nào để đối chiếu, lưu vết hay xác nhận ngày phát hành — đó là một lỗ hổng kiểm soát độc lập với việc chậm báo cáo. THỨ BA — hai nghĩa vụ tiền mặt đã biết ngày: cũng từ báo cáo T7, thuế được gia hạn theo Nghị định 245/2026/NĐ-CP gồm thuế GTGT kỳ T7–T9/2026 khoảng 4,3 tỷ đ đáo hạn 21/12/2026 và thuế TNDN tạm tính Q3/2026 khoảng 2 tỷ đ đáo hạn 30/12/2026, tổng khoảng 6,3 tỷ đ rơi vào tháng 12. Khoản TNDN Q2/2026 2.000.000.000 đ đã nộp đúng hạn 02/11/2026. Vấn đề là không có số dư tiền thực tế nào sau 31/07/2026 để đánh giá khả năng chi trả ~6,3 tỷ đ này, và mốc tiền duy nhất có được đã cũ 123 ngày. Về tuân thủ, bảng mở rộng lên 25 dòng với 20 dòng đã đến hạn: 3 đã nhận (BC dòng tiền T7 nhận muộn 102 ngày, PnL T7 muộn 32 ngày, PnL T8 muộn 1 ngày), 17 chưa nhận, dòng cũ nhất quá hạn 116 ngày. Chuỗi PnL nay đứt ba kỳ: T9 quá hạn 47 ngày, T10 quá hạn 16 ngày, T11 đến hạn 15/12. Ngoài ra kỳ này có một hạn hành chính rơi ngay sau ngày chốt: P.TCKT thông báo ngày 27/11 rằng nếu các bộ phận không phản hồi danh mục hợp đồng trước 03/12/2026 thì danh mục hiện có 'được xem là đã được xác nhận đầy đủ, chính xác' — đúng cơ chế im lặng-là-đồng thuận mà cảnh báo #15 đã nêu, nay áp cho toàn bộ danh mục hợp đồng và chỉ còn 2 ngày."
  },
  "kpi": [
   {
    "label": "Tuân thủ báo cáo",
-   "value": "2 / 18",
-   "sub": "16 báo cáo đã đến hạn vẫn chưa nhận · dòng cũ nhất quá hạn 100 ngày · kỳ trước: 2/15",
-   "level": "red"
+   "value": "3 / 20",
+   "level": "red",
+   "sub": "17 báo cáo đã đến hạn vẫn chưa nhận · dòng cũ nhất quá hạn 116 ngày · kỳ trước: 2/18"
   },
   {
-   "label": "PnL kỳ T10 (hạn 15/11)",
-   "value": "Chưa nhận",
-   "sub": "Đến hạn đúng ngày chốt · PnL kỳ T9 song song quá hạn 31 ngày — hai kỳ liền không có PnL",
-   "level": "red"
+   "label": "Tiền sẵn có 31/07/2026",
+   "value": "~29,92 tỷ đ",
+   "level": "amber",
+   "sub": "Số thực tế đầu tiên sau năm tháng · −8,96 tỷ đ (−23,0%) so 30/06 · thấp hơn kế hoạch 3,89 tỷ đ"
   },
   {
-   "label": "Phí DVVH Q3 — 40,25 tỷ đ",
-   "value": "Đã ký Phụ lục 05",
-   "sub": "Khép lại 83 ngày không dấu vết phê duyệt · còn mở: đã thực thu bao nhiêu",
-   "level": "ok"
+   "label": "Cầm cự gồm thuế & capex",
+   "value": "~3,09 tháng",
+   "level": "amber",
+   "sub": "Tính lại trên tiền thực tế 31/07 · ngưỡng ĐỎ là dưới 3 tháng · theo chi lõi: ~4,29 tháng"
   },
   {
-   "label": "Cơ chế “im lặng là đồng thuận”",
-   "value": "Không thành lập",
-   "sub": "CĐT phản hồi 02/11, sau mốc 31/10 hai ngày, nêu 2 điểm chưa đồng ý · Phụ lục 06 vẫn là dự thảo",
-   "level": "amber"
+   "label": "Thuế gia hạn đáo hạn 12/2026",
+   "value": "~6,3 tỷ đ",
+   "level": "red",
+   "sub": "GTGT T7–T9 hạn 21/12 (~4,3 tỷ) + TNDN Q3 hạn 30/12 (~2 tỷ) · không có số dư tiền nào sau 31/07 để đánh giá"
   },
   {
-   "label": "Mốc số liệu tiền gần nhất",
-   "value": "30/06/2026",
-   "sub": "⚠ chưa cập nhật — 138 ngày (~4,5 tháng) không có số dư tiền thực tế",
-   "level": "red"
+   "label": "Chuỗi PnL",
+   "value": "Đứt 3 kỳ",
+   "level": "red",
+   "sub": "T9 quá hạn 47 ngày · T10 quá hạn 16 ngày · T11 đến hạn 15/12 · mốc PnL gần nhất 16/09, đã 76 ngày"
   },
   {
-   "label": "Chi phí nhân sự T10 (báo cáo lương)",
-   "value": "~6,74 tỷ đ",
-   "sub": "Số thực tế đầu tiên sau T7, nhưng từ kênh báo cáo lương — KHÁC phạm vi PnL (cảnh báo #13)",
-   "level": "amber"
+   "label": "Hạn rà soát danh mục hợp đồng",
+   "value": "03/12/2026",
+   "level": "red",
+   "sub": "Còn 2 ngày · im lặng = xác nhận đầy đủ, chính xác · hợp đồng ngoài danh mục có thể bị tạm dừng thanh toán"
   }
  ],
  "summary": [
   {
    "level": "red",
-   "t": "Tuân thủ báo cáo tiếp tục xấu đi và nay đã lan sang kỳ T10: hai báo cáo dòng tiền kỳ T10 (hạn 07/11) quá hạn 8 ngày, PnL kỳ T10 đến hạn đúng ngày chốt 15/11 và chưa nhận được, trong khi PnL kỳ T9 đã quá hạn 31 ngày. Tính đến 15/11/2026 có 16/18 báo cáo đã đến hạn ở trạng thái CHƯA NHẬN (kỳ trước 13/15); dòng quá hạn lâu nhất là 100 ngày (BC dòng tiền kỳ T7, hạn 07/08). Hai kỳ liền không có PnL nghĩa là phát hiện chi phí nhân sự tháng 8 vượt ngưỡng 65% doanh thu đến nay vẫn không có tháng thứ ba để kết luận là một lần hay một xu hướng."
-  },
-  {
-   "level": "good",
-   "t": "TIẾN TRIỂN THẬT — cảnh báo nặng nhất về phê duyệt doanh thu đã được đóng. Thư KTT ngày 02/11 xác nhận: trên cơ sở biên bản họp HĐTV phía CĐT và xác nhận giữa TGĐ phía CĐT với PTGĐ phụ trách vận hành của Omni về chủ trương cho phép Omni giữ lại 10% ngân sách đã duyệt cộng phần thuế TNDN, hai bên ĐÃ THỐNG NHẤT VÀ KÝ Phụ lục số 05 điều chỉnh phí DVVH Q3/2026, và phụ lục này đã được phê duyệt. Đây là câu trả lời trực tiếp cho cảnh báo #9 — khoản doanh thu 40.253.699.290 đ trước VAT chốt giá từ 24/08 đã treo 83 ngày không có dấu vết phê duyệt nào quan sát được. Thư cũng xác nhận TGĐ phía CĐT được HĐTV giao thẩm quyền phê duyệt và điều chỉnh ngân sách, tức đã định danh được cấp có thẩm quyền mà các kỳ trước không xác định được."
+   "t": "Tuân thủ báo cáo vẫn là phát hiện nền: 20 dòng đã đến hạn, 17 chưa nhận, dòng cũ nhất quá hạn 116 ngày. Chuỗi PnL đứt ba kỳ liền (T9 quá hạn 47 ngày, T10 quá hạn 16 ngày, T11 hạn 15/12), nên phát hiện chi phí nhân sự tháng 8 vượt ngưỡng 65% doanh thu bước sang kỳ giám sát thứ tư mà vẫn không có tháng nào để đối chứng."
   },
   {
    "level": "amber",
-   "t": "Cơ chế “không phản hồi là đồng thuận” đã KHÔNG thành lập. KT trưởng phía CĐT phản hồi ngày 02/11 — hai ngày sau mốc 31/10 mà thư chốt ấn định — và nêu hai điểm chưa đồng ý: (a) nguyên tắc giữ lại 10% ngân sách cộng thuế TNDN “nên có quyết định từ Tập đoàn cho rõ ràng”; (b) phân bổ chi phí khối Back theo tỷ lệ 50:50 chưa phản ánh đúng vì khối lượng xử lý tại dự án Vinh nhiều hơn Long An, đề nghị phân bổ theo tỷ lệ chi phí thực tế phát sinh. Phía CĐT không có ý kiến về nguyên tắc tạm xuất hóa đơn theo ngân sách rồi điều chỉnh theo số thực tế vào tháng 11, nhưng lưu ý số liệu thực tế “có thể sẽ được hậu kiểm sau”. KSNB ghi nhận: rủi ro chốt doanh thu 11,14 tỷ đ bằng im lặng đã không xảy ra, nhưng khoản này hiện KHÔNG được chốt bằng gì cả — Phụ lục số 06 cho Q4 đến 15/11 vẫn là dự thảo, dù thư 02/11 nêu Omni dự kiến trình hồ sơ “trong tuần này”, tức đã 13 ngày."
+   "t": "ĐIỂM MỚI LỚN NHẤT CỦA KỲ: có số tiền thực tế tại 31/07/2026, lần đầu sau năm tháng — 4,92 tỷ đ tiền dư cộng 25 tỷ đ tiết kiệm, tổng ~29,92 tỷ đ. Giảm 8.956.331.030 đ (−23,0%) so 30/06 và thấp hơn kế hoạch ~3,89 tỷ đ. Phần hụt nằm trọn ở tiền gửi ngân hàng, không ở sổ tiết kiệm."
   },
   {
    "level": "red",
-   "t": "PHÁT HIỆN MỚI NẶNG NHẤT CỦA KỲ — báo cáo chi phí lương tháng 10/2026 (P.HCNS, 05/11) được PHÊ DUYỆT trong cùng ngày phát hành, trong khi chính email đó chứa hai bản diễn giải mâu thuẫn nhau về cùng một tháng. Bản thứ nhất: lao động tăng 11 người (tuyển mới 30, nghỉ việc 19), chi phí nhân sự giảm 222 triệu đ. Bản thứ hai: lao động có phát sinh lương tăng 10 người (T9: 522 → T10: 532; tuyển mới 30, nghỉ việc 14), chi phí nhân sự giảm 353 triệu đ (7,097 → 6,744 tỷ đ). Hai bản lệch nhau 5 người nghỉ việc và 131 triệu đ chi phí. Bảng tổng hợp trong cùng email ghi mức chênh so tháng liền kề là −222.230.699 đ, tức khớp bản thứ nhất và KHÔNG khớp bản thứ hai. Thêm một lỗi cộng: dòng “Tổng tiền thanh toán” của bảng kê chi phí đi lương ghi 5.771.993.791 đ, chỉ bằng tổng hai dòng chuyển khoản, BỎ SÓT dòng thanh toán tiền mặt 17.560.796 đ — tổng thực chi đúng là 5.789.554.587 đ."
+   "t": "Cách số liệu đến là một phát hiện riêng: báo cáo dòng tiền T7 chỉ xuất hiện qua ẢNH CHỤP trong thư mục Drive 09 TCKT ngày 17/11/2026, trong khi hộp thư PTGĐ TT không có email mang báo cáo dòng tiền nào kể từ 04/05/2026, và bản báo cáo tự nói là 'đã gửi các anh trước đó'. Báo cáo tài chính định kỳ đang đi qua một kênh không lưu vết, không đối chiếu được và nằm ngoài phạm vi quan sát của KSNB."
   },
   {
-   "level": "good",
-   "t": "Chốt kiểm soát mới được ban hành: ngày 06/11/2026 P.HCNS phát hành tới 21 người nhận trong Omni quyết định ban hành Ma trận phân quyền phê duyệt đối với hoạt động đầu tư và kinh doanh thương mại, dịch vụ, dưới dạng hai quyết định song song của hai pháp nhân phía CĐT, do Phó Tổng Giám đốc phụ trách Vận hành và Cây xanh ký thừa uỷ quyền Tổng Giám đốc, hiệu lực từ ngày ký. Đây là lần đầu trong phạm vi quan sát có một văn bản phân quyền phê duyệt bằng ma trận. LƯU Ý PHẠM VI: ma trận này áp cho hoạt động đầu tư và kinh doanh thương mại, dịch vụ của hai pháp nhân phía CĐT, nên CHƯA thể coi là đã khép lại cảnh báo #2 về ngưỡng phê duyệt 500 triệu đ đối với các khoản chi của chính Omni — cần đối chiếu trước khi kết luận."
+   "level": "red",
+   "t": "Hai nghĩa vụ thuế đã gia hạn rơi vào tháng 12/2026 với tổng khoảng 6,3 tỷ đ: thuế GTGT kỳ T7–T9 khoảng 4,3 tỷ đ hạn 21/12 và thuế TNDN tạm tính Q3 khoảng 2 tỷ đ hạn 30/12, theo Nghị định 245/2026/NĐ-CP. Không có số dư tiền thực tế nào sau 31/07/2026 để đánh giá khả năng chi trả."
+  },
+  {
+   "level": "red",
+   "t": "Khoản thuế TNDN tạm tính Q2/2026 2.000.000.000 đ đã nộp đúng hạn 02/11/2026 — nhưng phê duyệt được hoàn tất SAU khi tiền đã đi: KTT đề nghị PTGĐ TT phê duyệt để người phê duyệt tiếp theo 'có căn cứ ký duyệt' và kế toán 'hoàn thiện HSTT'. Chính KTT đề xuất đổi luồng phê duyệt từ lần sau."
+  },
+  {
+   "level": "red",
+   "t": "Cơ chế im lặng-là-đồng thuận tái xuất ở quy mô lớn hơn: email P.TCKT ngày 27/11 ấn định nếu không phản hồi danh mục hợp đồng trước 03/12/2026 thì danh mục hiện có được xem là đã xác nhận đầy đủ và chính xác; hợp đồng ngoài danh mục có thể bị tạm dừng thanh toán, và trách nhiệm chậm trễ được chuyển sang các bộ phận. Hạn này rơi 2 ngày sau ngày chốt."
   },
   {
    "level": "amber",
-   "t": "Đối tác môi giới leo thang lần hai: ngày 04/11/2026 phát công văn đòi nợ thứ hai, lần này nêu đích danh hóa đơn số 0000004 với số tiền 45.311.596 đ — là phí giao dịch thành công môi giới cho thuê mặt bằng tháng 9/2026, ứng đúng 41.192.360 đ trước VAT (tiền thuê 35.244.800 đ cộng phí dịch vụ 5.947.560 đ) cộng 10% VAT. Khoản này NẰM NGOÀI hai khoản 88.691.252 đ trước VAT đã theo dõi từ kỳ trước, nên tổng giá trị đang treo với đối tác này là 129.883.612 đ trước VAT. Công văn gửi tới pháp nhân phía CĐT là bên ký hợp đồng tư vấn, Omni ở vai trò nhận CC; ngày 04/11 phía CĐT bổ sung thêm một đầu mối vào luồng email để xử lý tiếp."
-  },
-  {
-   "level": "info",
-   "t": "Hai chốt kiểm soát định kỳ vẫn hoạt động và có phản hồi thực chất trong kỳ: Bảng kiểm tuân thủ tháng 10/2026 do bộ phận pháp chế phát hành ngày 02/11 đã tạo ra một chuỗi xử lý — PTGĐ TT truy vấn thời gian khắc phục các tồn tại, đặc biệt nội dung PCCC (03/11); GĐ và Phòng Nhân sự báo cáo làm rõ công tác đào tạo và cấp chứng chỉ nghiệp vụ bảo vệ (06/11); pháp chế trả lời thống nhất cách hiểu về mục đích và nguyên tắc xây dựng bảng kiểm (10/11). Họp giao ban tháng 11/2026 diễn ra ngày 03/11, báo cáo phát hành 06/11. KSNB ghi nhận nghịch lý kéo dài: chốt kiểm soát vận hành vận hành trơn, chốt kiểm soát báo cáo tài chính thì không."
+   "t": "Phí DVVH Q3/2026 (40.253.699.290 đ trước VAT) đã có Phụ lục 05 ký và phê duyệt, nhưng kỳ này có thêm bằng chứng gốc rằng tiền chưa về: tháng 7 cả hai CĐT không trả đồng phí DVVH nào; 03/08 một CĐT trả 1,5 tỷ đ phí DVVH Q2 và còn nợ 3,2 tỷ đ. Phụ lục 06 cho Q4 vẫn là dự thảo."
   }
  ],
  "compliance": {
-  "note": "Căn cứ email cam kết KTT 24/07/2026 (hạn: BC dòng tiền & SS dòng tiền ngày 7; PnL ngày 15; phân tích lãi-lỗ vs dòng tiền & SS ngân sách ngày 18 hằng tháng). Chốt dữ liệu 15/11/2026 (13:00 Asia/Saigon). Toàn bộ số ngày trễ dưới đây được TÍNH LẠI bằng script từ ngày chốt, không sao lại từ kỳ trước. Kỳ T10 bổ sung 5 dòng mới: ba hạn đã trôi qua (07/11, 07/11, 15/11) đều CHƯA NHẬN, hai dòng hạn 18/11 chưa đến hạn nên không tính vào tỷ lệ. Dòng PnL kỳ T10 đến hạn đúng ngày chốt và tại thời điểm chốt chưa nhận được. Hai dòng PnL T7/T8 giữ trạng thái “Đã nhận” theo dấu thời gian phát hành 16/09/2026.",
+  "note": "Căn cứ email cam kết của KTT ngày 24/07/2026 (hạn: BC dòng tiền & BC so sánh KH dòng tiền ngày 7; PnL ngày 15; phân tích lãi-lỗ vs dòng tiền & so sánh ngân sách ngày 18 hằng tháng). Chốt dữ liệu 01/12/2026 (13:00 Asia/Saigon). Toàn bộ số ngày trễ dưới đây được TÍNH LẠI bằng script từ ngày chốt, không sao lại từ kỳ trước. Kỳ này bảng mở rộng lên 25 dòng: 20 dòng đã đến hạn (trọn bốn kỳ T7–T10) và 5 dòng kỳ T11 chưa đến hạn, không tính vào tỷ lệ. THAY ĐỔI TRỌNG YẾU: dòng số 1 — BC dòng tiền kỳ T7 — chuyển từ CHƯA NHẬN sang ĐÃ NHẬN. Bản báo cáo xuất hiện ngày 17/11/2026 dưới dạng ẢNH CHỤP trong thư mục Drive 09 TCKT; nội dung báo cáo tự ghi mốc 05/08/2026, tức được soạn trong hạn, nhưng chỉ quan sát được sau 102 ngày và KHÔNG qua hộp thư. Hai dòng PnL T7/T8 giữ trạng thái Đã nhận theo dấu thời gian phát hành 16/09/2026. Ba dòng còn lại của kỳ T10 (hạn 15/11 và 18/11) đã trôi qua trong cửa sổ quét và đều CHƯA NHẬN.",
   "rows": [
    {
     "n": 1,
     "name": "BC dòng tiền — kỳ T7",
     "due": "07/08/2026",
-    "got": "—",
-    "status": "late",
-    "tag": "Quá hạn 100 ngày"
+    "got": "17/11/2026",
+    "status": "ok",
+    "tag": "Nhận muộn 102 ngày — qua ẢNH trong thư mục Drive"
    },
    {
     "n": 2,
@@ -93,7 +93,7 @@
     "due": "07/08/2026",
     "got": "—",
     "status": "late",
-    "tag": "Quá hạn 100 ngày"
+    "tag": "Quá hạn 116 ngày"
    },
    {
     "n": 3,
@@ -109,7 +109,7 @@
     "due": "18/08/2026",
     "got": "—",
     "status": "late",
-    "tag": "Quá hạn 89 ngày"
+    "tag": "Quá hạn 105 ngày"
    },
    {
     "n": 5,
@@ -117,7 +117,7 @@
     "due": "18/08/2026",
     "got": "—",
     "status": "late",
-    "tag": "Quá hạn 89 ngày"
+    "tag": "Quá hạn 105 ngày"
    },
    {
     "n": 6,
@@ -125,7 +125,7 @@
     "due": "07/09/2026",
     "got": "—",
     "status": "late",
-    "tag": "Quá hạn 69 ngày"
+    "tag": "Quá hạn 85 ngày"
    },
    {
     "n": 7,
@@ -133,7 +133,7 @@
     "due": "07/09/2026",
     "got": "—",
     "status": "late",
-    "tag": "Quá hạn 69 ngày"
+    "tag": "Quá hạn 85 ngày"
    },
    {
     "n": 8,
@@ -149,7 +149,7 @@
     "due": "18/09/2026",
     "got": "—",
     "status": "late",
-    "tag": "Quá hạn 58 ngày"
+    "tag": "Quá hạn 74 ngày"
    },
    {
     "n": 10,
@@ -157,7 +157,7 @@
     "due": "18/09/2026",
     "got": "—",
     "status": "late",
-    "tag": "Quá hạn 58 ngày"
+    "tag": "Quá hạn 74 ngày"
    },
    {
     "n": 11,
@@ -165,7 +165,7 @@
     "due": "07/10/2026",
     "got": "—",
     "status": "late",
-    "tag": "Quá hạn 39 ngày"
+    "tag": "Quá hạn 55 ngày"
    },
    {
     "n": 12,
@@ -173,7 +173,7 @@
     "due": "07/10/2026",
     "got": "—",
     "status": "late",
-    "tag": "Quá hạn 39 ngày"
+    "tag": "Quá hạn 55 ngày"
    },
    {
     "n": 13,
@@ -181,7 +181,7 @@
     "due": "15/10/2026",
     "got": "—",
     "status": "late",
-    "tag": "Quá hạn 31 ngày"
+    "tag": "Quá hạn 47 ngày"
    },
    {
     "n": 14,
@@ -189,7 +189,7 @@
     "due": "18/10/2026",
     "got": "—",
     "status": "late",
-    "tag": "Quá hạn 28 ngày"
+    "tag": "Quá hạn 44 ngày"
    },
    {
     "n": 15,
@@ -197,7 +197,7 @@
     "due": "18/10/2026",
     "got": "—",
     "status": "late",
-    "tag": "Quá hạn 28 ngày"
+    "tag": "Quá hạn 44 ngày"
    },
    {
     "n": 16,
@@ -205,7 +205,7 @@
     "due": "07/11/2026",
     "got": "—",
     "status": "late",
-    "tag": "Quá hạn 8 ngày"
+    "tag": "Quá hạn 24 ngày"
    },
    {
     "n": 17,
@@ -213,7 +213,7 @@
     "due": "07/11/2026",
     "got": "—",
     "status": "late",
-    "tag": "Quá hạn 8 ngày"
+    "tag": "Quá hạn 24 ngày"
    },
    {
     "n": 18,
@@ -221,23 +221,63 @@
     "due": "15/11/2026",
     "got": "—",
     "status": "late",
-    "tag": "Đến hạn hôm nay — chưa nhận"
+    "tag": "Quá hạn 16 ngày"
    },
    {
     "n": 19,
     "name": "BC phân tích lãi/lỗ vs dòng tiền — kỳ T10",
     "due": "18/11/2026",
     "got": "—",
-    "status": "pending",
-    "tag": "Hạn còn 3 ngày"
+    "status": "late",
+    "tag": "Quá hạn 13 ngày"
    },
    {
     "n": 20,
     "name": "BC so sánh ngân sách KH vs thực tế — kỳ T10",
     "due": "18/11/2026",
     "got": "—",
+    "status": "late",
+    "tag": "Quá hạn 13 ngày"
+   },
+   {
+    "n": 21,
+    "name": "BC dòng tiền — kỳ T11",
+    "due": "07/12/2026",
+    "got": "—",
     "status": "pending",
-    "tag": "Hạn còn 3 ngày"
+    "tag": "Hạn còn 6 ngày"
+   },
+   {
+    "n": 22,
+    "name": "BC so sánh KH dòng tiền vs thực tế — kỳ T11",
+    "due": "07/12/2026",
+    "got": "—",
+    "status": "pending",
+    "tag": "Hạn còn 6 ngày"
+   },
+   {
+    "n": 23,
+    "name": "BC Kết quả Kinh doanh (PnL) — kỳ T11",
+    "due": "15/12/2026",
+    "got": "—",
+    "status": "pending",
+    "tag": "Hạn còn 14 ngày"
+   },
+   {
+    "n": 24,
+    "name": "BC phân tích lãi/lỗ vs dòng tiền — kỳ T11",
+    "due": "18/12/2026",
+    "got": "—",
+    "status": "pending",
+    "tag": "Hạn còn 17 ngày"
+   },
+   {
+    "n": 25,
+    "name": "BC so sánh ngân sách KH vs thực tế — kỳ T11",
+    "due": "18/12/2026",
+    "got": "—",
+    "status": "pending",
+    "tag": "Hạn còn 17 ngày"
    }
   ]
  },
@@ -311,44 +351,79 @@
    "level": "red",
    "t": "HẠN phát hành PnL kỳ T10 — tại thời điểm chốt 13:00 chưa nhận được qua bất kỳ kênh nào",
    "note": "Hai kỳ PnL liên tiếp (T9 và T10) không về. Chốt kỳ giữa tháng 11: không có số tài chính định kỳ mới; giữ nguyên toàn bộ phần tiền, thanh khoản và PnL ở các mốc cũ và dán nhãn chưa cập nhật. Nguồn kiểm tra: hộp thư Outlook PTGĐ TT, thư mục Drive 09 TCKT (file mới nhất vẫn là bản 25/09/2026) và nhóm chat Teams — không có kết quả. Mọi số ngày trễ, tỷ lệ % và tổng cộng của kỳ được tính lại độc lập bằng script từ ngày chốt 15/11/2026 (Asia/Saigon)."
+  },
+  {
+   "d": "17/11",
+   "who": "TCKT / Drive",
+   "level": "amber",
+   "t": "Ảnh chụp BÁO CÁO DÒNG TIỀN THÁNG 7/2026 xuất hiện trong thư mục Drive 09 TCKT — nguồn số tiền thực tế đầu tiên sau 30/06/2026",
+   "note": "Báo cáo tự ghi mốc 05/08/2026 nên được soạn trong hạn (hạn 07/08), nhưng chỉ quan sát được sau 102 ngày và không qua hộp thư. Nội dung: số dư tiền 31/07 là 4,92 tỷ đ, tiết kiệm 25 tỷ đ (năm sổ, mỗi sổ 5 tỷ đ, lãi dự kiến 661 triệu đ), thu nhập lãi đến 31/07 là 327 triệu đ; các mốc gia hạn thuế theo Nghị định 245/2026/NĐ-CP; tháng 7 cả hai CĐT không trả phí DVVH; 03/08 một CĐT trả 1,5 tỷ đ phí DVVH Q2 còn nợ 3,2 tỷ đ; 05/08 hoàn tất thủ tục điều chỉnh phí DVVH Q3 với một CĐT và nhận 2,2 tỷ đ góp vốn."
+  },
+  {
+   "d": "17/11",
+   "who": "KTT / PTGĐ TT",
+   "level": "red",
+   "t": "Ảnh chụp trao đổi kèm Đề nghị thanh toán thuế TNDN tạm tính Q2/2026 — 2.000.000.000 đ đã nộp 02/11, phê duyệt hoàn tất sau khi tiền đã đi",
+   "note": "Đề nghị thanh toán số hiệu OMNI-FA-07, ngày đề nghị 26/10/2026, hạn thanh toán 30/10/2026, chuyển khoản vào Kho bạc Nhà nước. KTT xác nhận đã nộp đúng hạn và đúng số đã báo cáo, rồi đề nghị PTGĐ TT phê duyệt để người phê duyệt tiếp theo có căn cứ ký duyệt và kế toán hoàn thiện HSTT. KTT đồng thời đề xuất từ lần nộp thuế tiếp theo sẽ đổi luồng phê duyệt để đi qua PTGĐ TT trước."
+  },
+  {
+   "d": "17/11",
+   "who": "Khối Vận hành",
+   "level": "info",
+   "t": "Báo cáo họp giao ban tháng 11/2026 phát hành (họp 17/11)",
+   "note": "Chỉ ghi nhận đã phát hành. Nội dung chi tiết nằm sau một đường dẫn tài liệu, không có trong thân email, nên chưa đọc được để đối chiếu xem tình trạng chậm báo cáo tài chính có được nêu hay không."
+  },
+  {
+   "d": "19/11",
+   "who": "TCKT",
+   "level": "info",
+   "t": "Đề nghị thanh toán thuế GTGT tháng 10/2026 được trình ký",
+   "note": "Phù hợp với mốc gia hạn: Nghị định 245/2026/NĐ-CP chỉ gia hạn thuế GTGT các kỳ T7–T9/2026 đến 21/12/2026, nên kỳ T10 đến hạn theo lịch thường. Không quan sát được số tiền trong luồng ký."
+  },
+  {
+   "d": "27/11",
+   "who": "TCKT",
+   "level": "red",
+   "t": "Triển khai rà soát danh mục hợp đồng và thẩm định giá NCC — ấn định im lặng là xác nhận, hạn 03/12/2026",
+   "note": "Email nêu bốn nội dung có hệ quả kiểm soát: (a) các bộ phận phải rà soát danh mục hợp đồng 2025 và 2026 và phản hồi trước 03/12/2026; (b) sau hạn đó, nếu không phản hồi thì danh mục và thông tin hiện có được xem là đã xác nhận đầy đủ, chính xác; (c) hợp đồng phát sinh ngoài danh mục nhưng vẫn dùng có thể bị tạm dừng thanh toán để bổ sung hồ sơ; (d) trong khi chờ Quy trình mua sắm dự kiến ban hành trong tháng 12/2026, hợp đồng mới phải trình chủ trương và qua ĐTMS thẩm định giá trước khi chọn NCC và ký. Hai tệp danh mục hợp đồng đính kèm CHƯA mở."
   }
  ],
  "cash": {
-  "note": "⚠ chưa cập nhật — KHÔNG có số dư tiền thực tế tháng 7, 8, 9, 10 hay 11/2026; TCKT chưa phát hành báo cáo dòng tiền nào cho cả năm tháng. Bảng dưới GIỮ NGUYÊN từ kỳ trước: mốc thực tế gần nhất vẫn là 30/06/2026 (38.876.331.030 đ), nay đã cũ 138 ngày tức khoảng 4,5 tháng; cột 31/07 là ƯỚC TÍNH theo kế hoạch, không phải số thực tế. Không có cột nào phản ánh 31/08, 30/09, 31/10 hay 15/11/2026. Không suy luận số dư tiền từ báo cáo chi phí lương T10 vì đó là một khoản mục chi phí, không phải thực thu thực chi.",
+  "note": "CẬP NHẬT 01/12 — CỘT 31/07 THỰC TẾ ĐÃ CÓ SỐ, lần đầu sau năm tháng. Nguồn: ảnh chụp BÁO CÁO DÒNG TIỀN THÁNG 7/2026 của P.TCKT, xuất hiện trong thư mục Drive 09 TCKT ngày 17/11/2026. Báo cáo ghi số dư tiền tại 31/07/2026 là 4,92 tỷ đ và tiền gửi tiết kiệm 25 tỷ đ (năm sổ, mỗi sổ 5 tỷ đ), tức tổng tiền sẵn có khoảng 29,92 tỷ đ. So với mốc thực tế 30/06/2026 (38.876.331.030 đ) là GIẢM 8.956.331.030 đ, tương đương −23,0% trong một tháng; so với cột kế hoạch 31/07 (~33.807.606.624 đ) là THẤP HƠN khoảng 3,89 tỷ đ. Phần hụt nằm trọn ở tiền gửi ngân hàng (thực tế ~4,92 tỷ đ so với kế hoạch 8.470.287.824 đ), còn tiền gửi tiết kiệm đúng bằng kế hoạch 25 tỷ đ. GIỚI HẠN CỦA SỐ NÀY: báo cáo chỉ được đọc qua ảnh chụp và chỉ ghi số làm tròn đến 10 triệu đ, nên KHÔNG có số đến đơn vị đồng và không dùng để tính bất kỳ tỷ lệ cần độ chính xác cao; báo cáo cũng không tách tiền mặt khỏi tiền gửi ngân hàng và không có tổng thu/tổng chi tháng 7, nên không tính được dòng tiền thực chất T7. Tính lại số tháng cầm cự trên tiền thực tế 31/07: khoảng 4,29 tháng theo chi lõi (6,97 tỷ đ/tháng) và khoảng 3,09 tháng nếu gồm thuế và capex (9,68 tỷ đ/tháng) — sát ngưỡng ĐỎ dưới 3 tháng. Bảng cầm cự bên dưới GIỮ cột 31/07 ở dạng ước tính kế hoạch đúng như nhãn cột; hai con số thực tế vừa nêu là của mốc 31/07 thực tế. VẪN KHÔNG CÓ số dư tiền thực tế cho 31/08, 30/09, 31/10 và 30/11/2026: mốc tiền mới nhất là 31/07/2026, nay đã cũ 123 ngày.",
   "rows": [
    {
     "k": "Tiền gửi ngân hàng",
     "a": "13.656.057.577",
     "b": "8.832.021.030",
-    "c": null,
+    "c": "~4,92 tỷ",
     "d": "8.470.287.824"
    },
    {
     "k": "Tiền mặt",
     "a": "—",
     "b": "44.310.000",
-    "c": null,
+    "c": "gộp ở dòng trên",
     "d": "—"
    },
    {
     "k": "Sổ tiết kiệm",
     "a": "15.000.000.000",
     "b": "30.000.000.000",
-    "c": null,
+    "c": "25.000.000.000",
     "d": "25.000.000.000"
    },
    {
     "k": "Tổng tiền sẵn có",
     "a": "28.656.057.577",
     "b": "38.876.331.030",
-    "c": null,
+    "c": "~29,92 tỷ",
     "d": "~33.807.606.624",
     "total": true
    }
   ]
  },
  "realFlow": {
-  "note": "⚠ chưa cập nhật — không có dòng tiền thực tế tháng 7 đến tháng 11/2026. Bảng dưới là KẾ HOẠCH tháng 7 từ kỳ trước, giữ nguyên để tham chiếu, không phải số thực hiện.",
+  "note": "⚠ chưa cập nhật — bảng dưới vẫn là KẾ HOẠCH tháng 7, giữ nguyên để tham chiếu. Báo cáo dòng tiền T7 vừa quan sát được (ảnh, 17/11) cho biết SỐ DƯ tiền cuối tháng 7 nhưng KHÔNG có tổng thu và tổng chi tháng 7, nên không kiểm chứng được hai dòng đầu của bảng này.",
   "rows": [
    {
     "k": "Tổng thu",
@@ -370,7 +445,7 @@
     "total": true
    }
   ],
-  "comment": "So với tháng liền trước: tháng 6/2026 thực tế có dòng tiền thực chất DƯƠNG 5.198.891.520 đ (thu thực chất 15.190.981.009 đ, chi thực chất 9.992.089.489 đ). Kế hoạch T7 đảo chiều 10.267.615.926 đ do thu phí DVVH chỉ 7,0 tỷ đ (Bên liên quan A 3,0 tỷ + Bên liên quan B 4,0 tỷ) so với 15,0 tỷ đ tháng 6, đồng thời chi thực chất tăng 2.266.634.917 đ (+22,7%) chủ yếu vì kế hoạch nộp thuế TNDN 2,0 tỷ đ. CẬP NHẬT 15/11: sau hơn bốn tháng vẫn không có bất kỳ báo cáo dòng tiền thực tế nào để kiểm chứng kế hoạch T7 nói trên, nên toàn bộ nhận định đảo chiều dòng tiền của các kỳ trước vẫn ở trạng thái CHƯA KIỂM CHỨNG. Khoảng trống dữ liệu dòng tiền hiện đã dài 138 ngày, tức hơn một quý rưỡi, và đã bao trùm trọn bốn kỳ báo cáo T7–T10."
+  "comment": "So với tháng liền trước: tháng 6/2026 thực tế có dòng tiền thực chất DƯƠNG 5.198.891.520 đ (thu thực chất 15.190.981.009 đ, chi thực chất 9.992.089.489 đ). Kế hoạch T7 đảo chiều 10.267.615.926 đ do thu phí DVVH chỉ 7,0 tỷ đ (Bên liên quan A 3,0 tỷ + Bên liên quan B 4,0 tỷ) so với 15,0 tỷ đ tháng 6, đồng thời chi thực chất tăng 2.266.634.917 đ (+22,7%) chủ yếu vì kế hoạch nộp thuế TNDN 2,0 tỷ đ. CẬP NHẬT 01/12 — KIỂM CHỨNG MỘT PHẦN: báo cáo dòng tiền T7 (ảnh, 17/11) xác nhận chiều đảo nhưng NẶNG HƠN kế hoạch. Tiền sẵn có thực tế cuối tháng 7 là ~29,92 tỷ đ, tức giảm 8.956.331.030 đ so với 30/06, trong khi kế hoạch chỉ dự kiến giảm 5.068.724.406 đ — thực tế xấu hơn kế hoạch khoảng 3,89 tỷ đ. Báo cáo cũng nêu nguyên nhân khớp với giả thuyết của các kỳ trước: trong tháng 7 CẢ HAI CĐT không thanh toán bất kỳ khoản phí DVVH nào — một CĐT khó khăn dòng tiền, CĐT còn lại phải điều chỉnh lại phí DVVH Q3. Vì không có tổng thu/tổng chi T7, phần chênh 3,89 tỷ đ chưa truy được về khoản mục nào. Khoảng trống dòng tiền tính theo SỐ DƯ nay là 123 ngày (mốc 31/07/2026); tính theo DÒNG TIỀN thực chất vẫn là 154 ngày, vì tháng 6/2026 là tháng cuối cùng có đủ thu–chi, và đã bao trùm trọn bốn kỳ báo cáo T7–T10."
  },
  "runway": [
   {
@@ -395,7 +470,7 @@
    "level": "amber"
   }
  ],
- "receivables": "TIẾN TRIỂN TRỌNG YẾU Ở KHÂU PHÊ DUYỆT, CHƯA CÓ TIẾN TRIỂN Ở KHÂU THU TIỀN. Phí DVVH Q3/2026 (40.253.699.290 đ trước VAT, 44.279.069.220 đ sau VAT, chốt giá 24/08): thư KTT ngày 02/11 xác nhận hai bên ĐÃ THỐNG NHẤT VÀ KÝ Phụ lục số 05 điều chỉnh phí DVVH Q3/2026 và phụ lục đã được phê duyệt — khép lại 83 ngày không quan sát được dấu vết phê duyệt nào. Tuy nhiên KSNB VẪN chưa xác nhận được đã THỰC THU bao nhiêu, vì không có báo cáo dòng tiền nào cho T7–T10 để đối chiếu; đây là phần còn mở của cảnh báo #9. Phí DVVH Q4/2026: số mới vẫn là 34.022.787.662 đ trước VAT (sau VAT 37.425.066.429 đ), giảm 11.142.346.998 đ tức 24,67% so với 45.165.134.660 đ đã duyệt; chi tiết Vinh 30.675.829.455 → 21.489.641.651 đ và Long An 14.489.305.205 → 12.533.146.011 đ trước VAT. Số này đến 15/11 CHƯA được chốt bằng văn bản: cơ chế im lặng-là-đồng-thuận không thành lập vì CĐT đã phản hồi ngày 02/11, nhưng Phụ lục số 06 — mà chính KTT xác định là cơ sở pháp lý để thanh toán phí Q4 — đến ngày chốt vẫn ở dạng dự thảo, đã 13 ngày kể từ khi thư 02/11 nêu Omni dự kiến trình hồ sơ “trong tuần này”. Hai điểm CĐT chưa đồng ý vẫn mở: cơ chế giữ lại 10% ngân sách cộng thuế TNDN cần quyết định cấp Tập đoàn, và tỷ lệ phân bổ chi phí khối Back 50:50 bị CĐT đề nghị đổi sang tỷ lệ chi phí thực tế phát sinh, trong khi KTT giữ quan điểm 50:50 đã được HĐTV phía CĐT thông qua. Số phải thu ⚠ chưa cập nhật, giữ nguyên mốc 30/06/2026: Bên liên quan A còn phải thu 3.498.534.044 đ; Bên liên quan B đã thanh toán đủ Q1+Q2 (20.085.642.910 đ); số ngày phải thu ~9,8 ngày. Chưa có số liệu phải thu 31/07, 31/08, 30/09, 31/10 hay 15/11/2026.",
+ "receivables": "TIẾN TRIỂN Ở KHÂU PHÊ DUYỆT, VẪN KHÔNG CÓ TIẾN TRIỂN Ở KHÂU THU TIỀN — và kỳ này có thêm bằng chứng gốc về việc không thu được. Phí DVVH Q3/2026 (40.253.699.290 đ trước VAT) đã chốt giá 24/08/2026, nay 99 ngày, và Phụ lục số 05 được KTT xác nhận đã ký và đã phê duyệt (thư 02/11); nhưng đến 01/12 vẫn CHƯA quan sát được bản phụ lục đã ký, chưa có lệnh giải ngân và chưa có số thực thu nào. BẰNG CHỨNG MỚI từ báo cáo dòng tiền T7 (ảnh, 17/11): trong tháng 7/2026 cả hai CĐT KHÔNG thanh toán bất kỳ khoản phí DVVH nào; ngày 03/08 một CĐT thanh toán 1,5 tỷ đ phí DVVH Q2 và còn nợ 3,2 tỷ đ, có hẹn trả nốt trong tuần nhưng không có xác nhận nào về sau trong các kênh quan sát được; ngày 05/08 một CĐT thanh toán khoản góp vốn 2,2 tỷ đ, và báo cáo ghi rõ khoản góp vốn này được theo dõi riêng để xử lý khoản Chủ tịch cho Omni vay cùng dòng tiền giai đoạn đầu — đây là mắt nối trực tiếp tới cảnh báo #1 và #7. Tổng hợp lại: khoản doanh thu lớn nhất của năm đã có cơ sở phê duyệt sau 99 ngày, nhưng tiền vẫn chưa về, và tháng duy nhất có số thực tế cho thấy nguồn thu phí DVVH bằng 0.",
  "variance": {
   "t7": [
    {
@@ -441,7 +516,7 @@
     "level": "red"
    }
   ],
-  "t7note": "NGUỒN MỚI CỦA KỲ — báo cáo chi phí lương tháng 10/2026 của P.HCNS (05/11), thay cho bảng tháng 7 của các kỳ trước. Đây là số liệu nhân sự thực tế đầu tiên có được cho tháng 9 và tháng 10/2026, nhưng đến từ KÊNH BÁO CÁO LƯƠNG, KHÁC phạm vi tài khoản của PnL — xem cảnh báo #13, chênh lệch cùng loại ở tháng 7 là 937.506.440 đ. Vì vậy KHÔNG dùng con số này để tính tỷ lệ chi phí nhân sự trên doanh thu, và không đưa vào chuỗi MoM. Định biên T10: 532 người (khối hỗ trợ 13 + dự án A 352 + dự án B 167 — KSNB cộng lại khớp đúng 532). Đối chiếu độc lập bằng script: tổng AOP theo ba khối là 103.630.579.112 đ so với dòng tổng 103.630.579.111 đ (lệch 1 đ do làm tròn); tổng thực tế theo ba khối khớp đúng 57.649.030.818 đ; AOP trừ thực tế bằng 45.981.548.293 đ so với cột luỹ kế ghi 45.981.548.292 đ (lệch 1 đ). HAI LỖI TRỌNG YẾU trong chính báo cáo đã được phê duyệt: (1) hai bản diễn giải mâu thuẫn về cùng tháng 10 — bản A ghi tăng 11 người, nghỉ việc 19, chi phí giảm 222 triệu đ (cộng dọc +127 +24 −373 = −222, tự nhất quán); bản B ghi tăng 10 người, nghỉ việc 14, chi phí giảm 353 triệu đ, trong đó phép trừ 30 − 14 cho ra 16 chứ không phải 10 và phần dư 6 người được giải thích bằng nhóm “chưa phát sinh lương”; bảng tổng hợp ghi −222.230.699 đ, tức khớp bản A và lệch 131 triệu đ so với bản B; (2) dòng “Tổng tiền thanh toán” của bảng kê chi phí đi lương ghi 5.771.993.791 đ, đúng bằng tổng hai dòng chuyển khoản (5.766.953.051 + 5.040.740) nhưng bỏ sót dòng thanh toán tiền mặt 17.560.796 đ, nên tổng thực chi đúng là 5.789.554.587 đ và nhãn của dòng tổng cũng trùng lặp nhãn dòng thứ nhất. KSNB mô tả số liệu quan sát được, không kết luận nguyên nhân. LƯU Ý KHÔNG ĐỐI CHIẾU ĐƯỢC: khối hỗ trợ trong báo cáo lương chi DƯỚI AOP 495.648.945 đ, trong khi bảng thực hiện ngân sách T1–T9 ghi Văn phòng HO VƯỢT ngân sách 1.603.294.168 đ (cảnh báo #14) — hai bảng khác phạm vi (một bảng chỉ có chi phí lương, một bảng có toàn bộ chi phí) nên KHÔNG bù trừ cho nhau và không làm giảm nhẹ cảnh báo #14.",
+  "t7note": "NGUỒN MỚI CỦA KỲ — báo cáo chi phí lương tháng 10/2026 của P.HCNS (05/11), thay cho bảng tháng 7 của các kỳ trước. Đây là số liệu nhân sự thực tế đầu tiên có được cho tháng 9 và tháng 10/2026, nhưng đến từ KÊNH BÁO CÁO LƯƠNG, KHÁC phạm vi tài khoản của PnL — xem cảnh báo #13, chênh lệch cùng loại ở tháng 7 là 937.506.440 đ. Vì vậy KHÔNG dùng con số này để tính tỷ lệ chi phí nhân sự trên doanh thu, và không đưa vào chuỗi MoM. Định biên T10: 532 người (khối hỗ trợ 13 + dự án A 352 + dự án B 167 — KSNB cộng lại khớp đúng 532). Đối chiếu độc lập bằng script: tổng AOP theo ba khối là 103.630.579.112 đ so với dòng tổng 103.630.579.111 đ (lệch 1 đ do làm tròn); tổng thực tế theo ba khối khớp đúng 57.649.030.818 đ; AOP trừ thực tế bằng 45.981.548.293 đ so với cột luỹ kế ghi 45.981.548.292 đ (lệch 1 đ). HAI LỖI TRỌNG YẾU trong chính báo cáo đã được phê duyệt: (1) hai bản diễn giải mâu thuẫn về cùng tháng 10 — bản A ghi tăng 11 người, nghỉ việc 19, chi phí giảm 222 triệu đ (cộng dọc +127 +24 −373 = −222, tự nhất quán); bản B ghi tăng 10 người, nghỉ việc 14, chi phí giảm 353 triệu đ, trong đó phép trừ 30 − 14 cho ra 16 chứ không phải 10 và phần dư 6 người được giải thích bằng nhóm “chưa phát sinh lương”; bảng tổng hợp ghi −222.230.699 đ, tức khớp bản A và lệch 131 triệu đ so với bản B; (2) dòng “Tổng tiền thanh toán” của bảng kê chi phí đi lương ghi 5.771.993.791 đ, đúng bằng tổng hai dòng chuyển khoản (5.766.953.051 + 5.040.740) nhưng bỏ sót dòng thanh toán tiền mặt 17.560.796 đ, nên tổng thực chi đúng là 5.789.554.587 đ và nhãn của dòng tổng cũng trùng lặp nhãn dòng thứ nhất. KSNB mô tả số liệu quan sát được, không kết luận nguyên nhân. LƯU Ý KHÔNG ĐỐI CHIẾU ĐƯỢC: khối hỗ trợ trong báo cáo lương chi DƯỚI AOP 495.648.945 đ, trong khi bảng thực hiện ngân sách T1–T9 ghi Văn phòng HO VƯỢT ngân sách 1.603.294.168 đ (cảnh báo #14) — hai bảng khác phạm vi (một bảng chỉ có chi phí lương, một bảng có toàn bộ chi phí) nên KHÔNG bù trừ cho nhau và không làm giảm nhẹ cảnh báo #14. CẬP NHẬT 01/12: trong cửa sổ quét 16/11–01/12 KHÔNG có báo cáo so sánh ngân sách nào được phát hành (hai dòng kỳ T9 quá hạn 44 ngày, hai dòng kỳ T10 quá hạn 13 ngày), nên bảng này giữ nguyên nguồn báo cáo chi phí lương tháng 10/2026 của P.HCNS. Báo cáo dòng tiền T7 vừa quan sát được không chứa số ngân sách nên không bổ sung được dòng nào.",
   "carry": [
    {
     "k": "Chi mua sắm CCDC, TTB dài hạn (mua ô tô)",
@@ -479,10 +554,10 @@
     "level": "info"
    }
   ],
-  "carrynote": "Hai khoản ĐỎ vượt đồng thời cả hai ngưỡng trọng yếu (trên 20% VÀ trên 500 triệu đ). NGHĨA VỤ CHUYỂN TIẾP SANG THÁNG 7: BHXH 663.120.827 đ + thuế TNCN 276.300.345 đ chưa nộp trong tháng 6, cộng phần chi phí gắn kết đã ghi nhận nhưng chưa chi tiền khoảng 1.010.021.941 đ — tổng khoảng 1,95 tỷ đ không nằm trong kế hoạch dòng tiền tháng 7. Chưa kiểm chứng được vì thiếu số liệu T7."
+  "carrynote": "Hai khoản ĐỎ vượt đồng thời cả hai ngưỡng trọng yếu (trên 20% VÀ trên 500 triệu đ). NGHĨA VỤ CHUYỂN TIẾP SANG THÁNG 7: BHXH 663.120.827 đ + thuế TNCN 276.300.345 đ chưa nộp trong tháng 6, cộng phần chi phí gắn kết đã ghi nhận nhưng chưa chi tiền khoảng 1.010.021.941 đ — tổng khoảng 1,95 tỷ đ không nằm trong kế hoạch dòng tiền tháng 7. Chưa kiểm chứng được vì thiếu số liệu T7. CẬP NHẬT 01/12: không có số mới cho các khoản chuyển tiếp. Riêng khoản vốn điều lệ góp thiếu 6,57 tỷ đ nay có thêm một dữ kiện cần đối chiếu: báo cáo dòng tiền T7 nêu khoản góp vốn 2,2 tỷ đ nhận ngày 05/08/2026, được theo dõi riêng để xử lý khoản Chủ tịch cho Omni vay và dòng tiền giai đoạn đầu — chưa rõ khoản này có làm giảm phần góp thiếu hay không."
  },
  "pnl": {
-  "note": "⚠ chưa cập nhật — PnL kỳ T9/2026 (hạn 15/10) quá hạn 31 ngày và PnL kỳ T10/2026 (hạn 15/11) đến hạn đúng ngày chốt mà chưa nhận được; cả hai đều KHÔNG được phát hành. Bảng dưới vẫn là luỹ kế T1–T8 và riêng tháng 8, giữ nguyên từ kỳ trước. Không có số doanh thu, chi phí hay lợi nhuận của tháng 9, 10 và 11/2026. Báo cáo chi phí lương T10 có số nhân sự thực tế nhưng khác phạm vi PnL nên không được đưa vào bảng này.",
+  "note": "⚠ chưa cập nhật — chuỗi PnL nay đứt BA kỳ. PnL kỳ T9/2026 (hạn 15/10) quá hạn 47 ngày, PnL kỳ T10/2026 (hạn 15/11) quá hạn 16 ngày, và PnL kỳ T11/2026 đến hạn 15/12/2026. Điểm dữ liệu PnL thực tế gần nhất vẫn là tháng 8/2026, công bố 16/09/2026, nay đã 76 ngày. Báo cáo dòng tiền T7 quan sát được trong kỳ này KHÔNG chứa doanh thu, chi phí hay lợi nhuận, nên không bù được khoảng trống PnL.",
   "h1label": "Lũy kế T1–T8/2026",
   "t6label": "Riêng tháng 8",
   "rows": [
@@ -581,14 +656,14 @@
    "level": "amber",
    "since": "12/08/2026",
    "title": "Phí DVVH Q3 — ĐÃ CÓ PHÊ DUYỆT: Phụ lục 05 đã ký; phần còn mở là đã thực thu bao nhiêu",
-   "detail": "HẠ TỪ ĐỎ XUỐNG CAM. Thư KTT ngày 02/11/2026 xác nhận hai bên ĐÃ THỐNG NHẤT VÀ KÝ Phụ lục số 05 điều chỉnh phí DVVH Q3/2026 và phụ lục này ĐÃ ĐƯỢC PHÊ DUYỆT, trên cơ sở biên bản họp HĐTV phía CĐT (giao TGĐ phía CĐT thẩm quyền phê duyệt và điều chỉnh ngân sách), cuộc họp tháng 8/2026 giữa các bên, và xác nhận giữa TGĐ phía CĐT với PTGĐ phụ trách vận hành của Omni về chủ trương cho Omni giữ lại 10% ngân sách đã duyệt cộng phần thuế TNDN. Như vậy khoản doanh thu 40.253.699.290 đ trước VAT (44.279.069.220 đ sau VAT, chốt giá 24/08) đã có cơ sở pháp lý, sau 83 ngày KSNB không quan sát được dấu vết phê duyệt nào. ĐÂY LÀ MỤC ĐẦU TIÊN ĐƯỢC HẠ CẤP SAU NHIỀU KỲ. Phần CÒN MỞ, và là lý do chưa đóng hẳn: (a) chưa quan sát được lệnh giải ngân và chưa xác nhận được đã THỰC THU bao nhiêu, vì không có báo cáo dòng tiền nào cho T7–T10 để đối chiếu; (b) khoản “phí DVVH điều chỉnh giảm Q3.26 — phần thiếu” 75.133.585 đ xuất hiện ở cột tính phí Q4 của Vinh vẫn chưa có thuyết minh về nguồn gốc. KSNB chỉ xác nhận phần quan sát được: có phê duyệt, chưa rõ dòng tiền."
+   "detail": "HẠ TỪ ĐỎ XUỐNG CAM. Thư KTT ngày 02/11/2026 xác nhận hai bên ĐÃ THỐNG NHẤT VÀ KÝ Phụ lục số 05 điều chỉnh phí DVVH Q3/2026 và phụ lục này ĐÃ ĐƯỢC PHÊ DUYỆT, trên cơ sở biên bản họp HĐTV phía CĐT (giao TGĐ phía CĐT thẩm quyền phê duyệt và điều chỉnh ngân sách), cuộc họp tháng 8/2026 giữa các bên, và xác nhận giữa TGĐ phía CĐT với PTGĐ phụ trách vận hành của Omni về chủ trương cho Omni giữ lại 10% ngân sách đã duyệt cộng phần thuế TNDN. Như vậy khoản doanh thu 40.253.699.290 đ trước VAT (44.279.069.220 đ sau VAT, chốt giá 24/08) đã có cơ sở pháp lý, sau 83 ngày KSNB không quan sát được dấu vết phê duyệt nào. ĐÂY LÀ MỤC ĐẦU TIÊN ĐƯỢC HẠ CẤP SAU NHIỀU KỲ. Phần CÒN MỞ, và là lý do chưa đóng hẳn: (a) chưa quan sát được lệnh giải ngân và chưa xác nhận được đã THỰC THU bao nhiêu, vì không có báo cáo dòng tiền nào cho T7–T10 để đối chiếu; (b) khoản “phí DVVH điều chỉnh giảm Q3.26 — phần thiếu” 75.133.585 đ xuất hiện ở cột tính phí Q4 của Vinh vẫn chưa có thuyết minh về nguồn gốc. KSNB chỉ xác nhận phần quan sát được: có phê duyệt, chưa rõ dòng tiền. CẬP NHẬT 01/12 — có thêm hai dữ kiện trái chiều. Bằng chứng xấu: báo cáo dòng tiền T7 (ảnh, 17/11) ghi rõ trong tháng 7/2026 cả hai CĐT không thanh toán bất kỳ khoản phí DVVH nào, và ngày 03/08 một CĐT mới trả 1,5 tỷ đ phí DVVH Q2 trong khi còn nợ 3,2 tỷ đ — tức khâu thực thu vẫn chưa có tiến triển nào quan sát được, phí DVVH Q3 nay đã 99 ngày kể từ mốc chốt giá 24/08. Dữ kiện cần làm rõ: cùng báo cáo đó nói ngày 05/08/2026 'thủ tục điều chỉnh phí DVVH Q3 đã hoàn tất (ký phụ lục, trình lại HSTT)' với một CĐT — mốc 05/08 KHÔNG khớp với mốc chốt giá 24/08/2026 và lời xác nhận ngày 02/11 mà trang này đang dùng. KSNB chưa xác định được đây là cùng một phụ lục hay hai văn bản khác nhau, cũng chưa đọc được bản ký của bất kỳ bản nào."
   },
   {
    "n": 10,
    "level": "red",
    "since": "07/08/2026",
-   "title": "Chậm phát hành báo cáo — LAN SANG KỲ T10: 16/18 chưa nhận, dòng cũ nhất quá hạn 100 ngày",
-   "detail": "GIỮ Ở ĐỎ và xấu thêm. Kỳ T10 đã bổ sung ba dòng quá hạn: hai báo cáo dòng tiền (hạn 07/11) quá hạn 8 ngày và PnL (hạn 15/11) đến hạn đúng ngày chốt mà chưa nhận được. Tính đến 15/11/2026: 16/18 báo cáo đã đến hạn ở trạng thái CHƯA NHẬN (kỳ trước 13/15), dòng lâu nhất quá hạn 100 ngày. Mốc đáng lo nhất là PnL: hai kỳ liên tiếp T9 và T10 không về, sau khi PnL T8 từng chỉ trễ 1 ngày — xác nhận lần phát hành 16/09 là sự kiện đơn lẻ, không phải thay đổi quy trình. Bốn kỳ liên tiếp T7–T10 không có một báo cáo dòng tiền nào. Hệ quả giám sát: khoảng trống dữ liệu dòng tiền đã dài 138 ngày và mọi chỉ số thanh khoản trên dashboard vẫn neo ở 30/06/2026. Đối chiếu thêm: trong cùng kỳ, chốt kiểm soát vận hành (Bảng kiểm tuân thủ tháng 10) phát hành đúng hạn và tạo ra chuỗi xử lý có phản hồi của cả PTGĐ TT, GĐ và pháp chế — tức vấn đề không nằm ở năng lực phát hành báo cáo của công ty nói chung, mà khoanh vùng ở nhóm báo cáo tài chính định kỳ của TCKT."
+   "title": "Chậm phát hành báo cáo — TRỌN BỐN KỲ T7–T10: 17/20 chưa nhận, dòng cũ nhất quá hạn 116 ngày",
+   "detail": "Tại 01/12/2026 bảng tuân thủ có 25 dòng, 20 dòng đã đến hạn, chỉ 3 dòng đã nhận và 17 dòng CHƯA NHẬN; dòng cũ nhất quá hạn 116 ngày. So kỳ trước (2/18 tại 15/11) tỷ lệ nhận có nhích lên nhưng chỉ vì một dòng cũ được ghi nhận muộn, không vì TCKT phát hành thêm báo cáo nào trong cửa sổ quét. Ba dòng kỳ T10 đã trôi qua hạn trong kỳ này (15/11 và 18/11) đều không về. Chuỗi PnL đứt ba kỳ: T9 quá hạn 47 ngày, T10 quá hạn 16 ngày, T11 đến hạn 15/12. Hai yêu cầu giải trình gửi TCKT hạn 23/09/2026 nay quá hạn 69 ngày và vẫn chưa xác nhận được đã phát hành thành văn bản chính thức hay chưa."
   },
   {
    "n": 11,
@@ -623,7 +698,7 @@
    "level": "amber",
    "since": "31/10/2026",
    "title": "Điều chỉnh doanh thu 11,14 tỷ đ: cơ chế im lặng KHÔNG thành lập, nhưng khoản này cũng chưa được chốt bằng gì cả",
-   "detail": "HẠ TỪ ĐỎ XUỐNG CAM và đổi bản chất rủi ro. Rủi ro gốc đã KHÔNG xảy ra: thư 31/10 ấn định “nếu hết ngày không có phản hồi thì xem như thống nhất”, nhưng KT trưởng phía CĐT ĐÃ phản hồi ngày 02/11 — hai ngày sau mốc — nên điều chỉnh giảm phí DVVH Q4 trị giá 11.142.346.998 đ trước VAT (−24,67%) không bị chốt bằng im lặng. Rủi ro MỚI là trạng thái lơ lửng: đến 15/11 khoản này không được chốt bằng văn bản nào. Phụ lục số 06 — mà chính KTT xác định “là cơ sở pháp lý để thực hiện thanh toán phí DVVH Q4/2026” — vẫn ở dạng dự thảo, đã 13 ngày kể từ khi thư 02/11 nêu Omni dự kiến trình hồ sơ “trong tuần này”. Hai điểm bất đồng còn mở: (a) CĐT cho rằng nguyên tắc giữ lại 10% ngân sách cộng thuế TNDN “nên có quyết định từ Tập đoàn cho rõ ràng” — tức chính cơ sở để tính giá trị Omni giữ lại (Vinh 16.399.532.471 đ, Long An 6.698.305.273 đ) đang bị đặt vấn đề về thẩm quyền; (b) CĐT đề nghị bỏ tỷ lệ phân bổ chi phí khối Back 50:50 để phân bổ theo tỷ lệ chi phí thực tế phát sinh vì khối lượng tại Vinh nhiều hơn Long An, trong khi KTT giữ quan điểm 50:50 đã được HĐTV phía CĐT thông qua khi bảo vệ ngân sách. ĐIỂM TÍCH CỰC đã ghi nhận: thư 02/11 lần đầu định danh cấp có thẩm quyền phê duyệt và điều chỉnh ngân sách phía CĐT, điều mà các kỳ trước không xác định được. KSNB vẫn đề nghị văn bản xác nhận hai chiều trước khi xuất hóa đơn điều chỉnh."
+   "detail": "HẠ TỪ ĐỎ XUỐNG CAM và đổi bản chất rủi ro. Rủi ro gốc đã KHÔNG xảy ra: thư 31/10 ấn định “nếu hết ngày không có phản hồi thì xem như thống nhất”, nhưng KT trưởng phía CĐT ĐÃ phản hồi ngày 02/11 — hai ngày sau mốc — nên điều chỉnh giảm phí DVVH Q4 trị giá 11.142.346.998 đ trước VAT (−24,67%) không bị chốt bằng im lặng. Rủi ro MỚI là trạng thái lơ lửng: đến 15/11 khoản này không được chốt bằng văn bản nào. Phụ lục số 06 — mà chính KTT xác định “là cơ sở pháp lý để thực hiện thanh toán phí DVVH Q4/2026” — vẫn ở dạng dự thảo, đã 13 ngày kể từ khi thư 02/11 nêu Omni dự kiến trình hồ sơ “trong tuần này”. Hai điểm bất đồng còn mở: (a) CĐT cho rằng nguyên tắc giữ lại 10% ngân sách cộng thuế TNDN “nên có quyết định từ Tập đoàn cho rõ ràng” — tức chính cơ sở để tính giá trị Omni giữ lại (Vinh 16.399.532.471 đ, Long An 6.698.305.273 đ) đang bị đặt vấn đề về thẩm quyền; (b) CĐT đề nghị bỏ tỷ lệ phân bổ chi phí khối Back 50:50 để phân bổ theo tỷ lệ chi phí thực tế phát sinh vì khối lượng tại Vinh nhiều hơn Long An, trong khi KTT giữ quan điểm 50:50 đã được HĐTV phía CĐT thông qua khi bảo vệ ngân sách. ĐIỂM TÍCH CỰC đã ghi nhận: thư 02/11 lần đầu định danh cấp có thẩm quyền phê duyệt và điều chỉnh ngân sách phía CĐT, điều mà các kỳ trước không xác định được. KSNB vẫn đề nghị văn bản xác nhận hai chiều trước khi xuất hóa đơn điều chỉnh. CẬP NHẬT 01/12 — CƠ CHẾ NÀY TÁI XUẤT, Ở QUY MÔ LỚN HƠN VÀ TỪ PHÍA NỘI BỘ: email P.TCKT ngày 27/11/2026 ấn định rằng nếu các bộ phận không phản hồi danh mục hợp đồng trước 03/12/2026 thì danh mục và thông tin hiện có 'được xem là đã được xác nhận đầy đủ, chính xác'. Xem cảnh báo #22."
   },
   {
    "n": 16,
@@ -652,124 +727,161 @@
    "since": "02/11/2026",
    "title": "MỚI — Phụ lục 06 chưa ký: phí DVVH Q4 chưa có cơ sở pháp lý để thanh toán, trong khi hóa đơn T10 đã xuất theo số cũ",
    "detail": "Thư KTT ngày 02/11 nêu rõ Phụ lục số 06 điều chỉnh phí DVVH Q4/2026 “là cơ sở pháp lý để thực hiện thanh toán phí DVVH Q4/2026”, gửi dự thảo để hai bên rà soát, và nêu Omni dự kiến trình hồ sơ sang CĐT “trong tuần này”, đồng thời đề nghị phía CĐT đẩy nhanh tiến độ thanh toán “để đảm bảo nguồn kinh phí phục vụ hoạt động vận hành”. Đến ngày chốt 15/11, tức 13 ngày sau, KSNB chưa quan sát được Phụ lục 06 đã được trình, ký hay phê duyệt. Rủi ro kép: (a) toàn bộ phí DVVH Q4 — số mới 34.022.787.662 đ trước VAT — chưa có cơ sở pháp lý để thanh toán, trong khi chính thư của KTT nêu nhu cầu nguồn kinh phí phục vụ vận hành; (b) hóa đơn tháng 10 đã được xác định sẽ xuất theo số CŨ (cảnh báo #16), nên mỗi tháng trôi qua mà Phụ lục 06 chưa ký thì khối lượng chênh lệch phải điều chỉnh vào tháng 11 và 12 càng lớn, trong khi hai điểm CĐT chưa đồng ý ở cảnh báo #15 vẫn chưa được giải quyết. Đây là rủi ro thanh khoản trực tiếp và cần theo dõi ở kỳ tới như một mốc có hạn, không phải một ghi nhận thụ động."
+  },
+  {
+   "n": 20,
+   "level": "red",
+   "since": "17/11/2026",
+   "title": "MỚI — Kênh phát hành báo cáo tài chính định kỳ không lưu vết: báo cáo dòng tiền T7 tồn tại nhưng chỉ lộ ra sau 102 ngày qua một ảnh chụp",
+   "detail": "Báo cáo DÒNG TIỀN THÁNG 7/2026 của P.TCKT được quan sát lần đầu ngày 17/11/2026, dưới dạng ảnh chụp đặt trong thư mục Drive 09 TCKT. Bản thân báo cáo ghi mốc 05/08/2026, tức được soạn TRONG hạn (hạn 07/08/2026), và văn bản trao đổi kèm theo nói 'như báo cáo dòng tiền kỳ tháng 7 em đã gửi các anh trước đó'. Đối chiếu lại hộp thư PTGĐ TT: KHÔNG có email nào mang báo cáo dòng tiền kể từ 04/05/2026. Kết luận kiểm soát: báo cáo tài chính định kỳ đang được phát hành qua một kênh nằm ngoài cả hộp thư Outlook, thư mục Drive 09 TCKT và Teams — ba kênh duy nhất KSNB quan sát được. Hệ quả: (a) không có dấu thời gian phát hành đáng tin để đo tuân thủ, nên con số 17/20 chưa nhận là theo kênh quan sát được và có thể không phản ánh đúng số thực sự chưa phát hành theo cả hai hướng; (b) không có bản gốc để đối chiếu số liệu, chỉ có ảnh chụp với số làm tròn; (c) một báo cáo đã tới Ban điều hành từ tháng 8 nhưng KSNB mất 102 ngày mới biết, hoàn toàn tình cờ. Đây là lỗ hổng độc lập với việc chậm báo cáo ở cảnh báo #10 và cần được xử lý bằng quy định kênh phát hành, không bằng việc nhắc hạn."
+  },
+  {
+   "n": 21,
+   "level": "red",
+   "since": "02/11/2026",
+   "title": "MỚI — Thuế TNDN tạm tính Q2/2026 2.000.000.000 đ: tiền đã đi ngày 02/11, phê duyệt được hoàn tất sau đó",
+   "detail": "Đề nghị thanh toán số hiệu OMNI-FA-07, ngày đề nghị 26/10/2026, hạn thanh toán 30/10/2026, nội dung nộp thuế TNDN tạm tính Q2/2026, số tiền 2.000.000.000 đ, chuyển khoản vào Kho bạc Nhà nước. Theo trao đổi của KTT (ảnh chụp, 17/11), P.TCKT đã thực hiện nộp đúng hạn 02/11/2026 và đúng số đã báo cáo — phần này là điểm tốt và khớp với mốc gia hạn 02/11/2026 trong báo cáo dòng tiền T7. Vấn đề là trình tự: sau khi tiền đã đi, KTT mới đề nghị PTGĐ TT phê duyệt, với lý do nêu thẳng là để người phê duyệt tiếp theo 'có căn cứ ký duyệt bộ này' và kế toán 'hoàn thiện HSTT'. Nghĩa là hồ sơ phê duyệt của một khoản chi 2 tỷ đ được hoàn tất SAU khi thanh toán, chứ không phải trước. Tình tiết giảm nhẹ: khoản này đã có một cấp phê duyệt trước khi chi và số tiền đúng bằng số đã báo cáo trước đó, nên đây là lỗi trình tự và hồ sơ, không phải chi ngoài kiểm soát. Tình tiết tăng nặng: chính KTT nói sẽ 'set lại luồng phê duyệt' từ lần nộp thuế tiếp theo để đi qua PTGĐ TT trước — tức luồng đang dùng cho các khoản thuế trước đó cũng không đi qua PTGĐ TT. Cần xác định phạm vi: có bao nhiêu khoản thuế đã nộp theo luồng cũ trong năm 2026, và ngưỡng nào trong Ma trận phân quyền phê duyệt (cảnh báo #18, Phụ lục 01 chưa mở) áp cho khoản này."
+  },
+  {
+   "n": 22,
+   "level": "red",
+   "since": "27/11/2026",
+   "title": "MỚI — Im lặng là xác nhận, áp cho TOÀN BỘ danh mục hợp đồng, hạn 03/12/2026 (còn 2 ngày tại ngày chốt)",
+   "detail": "Email P.TCKT ngày 27/11/2026 gửi các bộ phận vận hành, PTGĐ TT nhận CC, kèm hai tệp danh mục hợp đồng phát sinh 2025 và 2026. Bốn nội dung có hệ quả kiểm soát: (a) các bộ phận phải kiểm tra, bổ sung, cập nhật danh mục và gửi lại trước 03/12/2026; (b) 'sau thời hạn trên, nếu P. TCKT không nhận được phản hồi, danh sách và thông tin hiện có sẽ được xem là đã được các Bộ phận/Phòng ban xác nhận đầy đủ, chính xác' — đúng cơ chế im lặng-là-đồng thuận mà cảnh báo #15 đã nêu với CĐT, nay do nội bộ áp lên toàn bộ danh mục hợp đồng; (c) hợp đồng phát sinh ngoài danh mục nhưng vẫn tiếp tục sử dụng CÓ THỂ BỊ TẠM DỪNG THANH TOÁN để bổ sung hồ sơ, và trách nhiệm cho vướng mắc hoặc chậm trễ thanh toán phát sinh được chuyển sang bộ phận liên quan; (d) trong khi chờ Quy trình mua sắm dự kiến ban hành trong tháng 12/2026, mọi hợp đồng mới phải trình chủ trương và qua ĐTMS thẩm định giá trước khi chọn NCC và ký. Rủi ro cụ thể: hạn 03/12 chỉ cách ngày chốt 2 ngày; nếu Omni không rà soát kịp thì một danh mục hợp đồng do bên khác lập trở thành đã được Omni xác nhận là 'đầy đủ, chính xác', và mọi hợp đồng bị bỏ sót vừa mất căn cứ thanh toán vừa kéo trách nhiệm về phía bộ phận. Hai tệp danh mục CHƯA mở nên chưa biết danh mục có bao nhiêu hợp đồng, tổng giá trị bao nhiêu và có thiếu hợp đồng nào của Omni hay không."
+  },
+  {
+   "n": 23,
+   "level": "red",
+   "since": "17/11/2026",
+   "title": "MỚI — Khoảng 6,3 tỷ đ thuế đã gia hạn đáo hạn trong tháng 12/2026, không có số dư tiền nào sau 31/07 để đánh giá khả năng chi trả",
+   "detail": "Báo cáo dòng tiền T7 (ảnh, 17/11) cho biết P.TCKT đã gửi công văn xin gia hạn và được cơ quan thuế chấp thuận theo Nghị định số 245/2026/NĐ-CP ngày 27/6/2026, với ba mốc: thuế GTGT các kỳ T7–T9/2026 gia hạn đến 21/12/2026, số gia hạn dự kiến khoảng 4,3 tỷ đ; thuế TNDN tạm tính Q2/2026 gia hạn đến 02/11/2026, khoảng 2 tỷ đ (ĐÃ NỘP, xem cảnh báo #21); thuế TNDN tạm tính Q3/2026 gia hạn đến 30/12/2026, khoảng 2 tỷ đ. Như vậy khoảng 6,3 tỷ đ nghĩa vụ thuế dồn vào 10 ngày cuối tháng 12/2026. Đối chiếu nguồn: tiền sẵn có thực tế gần nhất là ~29,92 tỷ đ tại 31/07/2026, đã cũ 123 ngày, và không có số dư thực tế nào cho 31/08, 30/09, 31/10 hay 30/11. Trên mốc 31/07 thì số tháng cầm cự gồm thuế và capex đã là ~3,09 tháng, sát ngưỡng ĐỎ dưới 3 tháng. Báo cáo cũng nêu chủ trương gửi tiết kiệm số thuế được gia hạn để hưởng lãi (dự kiến khoảng 94 triệu đ) và đảm bảo dòng tiền khi đến hạn — nhưng KSNB chưa có chứng từ nào xác nhận chủ trương này được thực hiện, cũng chưa biết sổ tiết kiệm 5 tỷ đ đáo hạn 15/11/2026 (lãi dự kiến 201 triệu đ) đã được tái tục hay rút, trong khi cảnh báo #6 đã từng ghi nhận mất lãi do rút sổ trước hạn. Đây là rủi ro thanh khoản có NGÀY XÁC ĐỊNH, không phải rủi ro tiềm tàng."
   }
  ],
- "flagsNote": "Kỳ này là kỳ đầu tiên sau nhiều kỳ có mục được HẠ CẤP, không chỉ nâng cấp. Các mục #1–#7 là cảnh báo tồn đọng từ H1/2026; trong cửa sổ quét 02/11–15/11 KHÔNG có hồ sơ mới làm thay đổi trạng thái đóng/mở của chúng. Mục #8 giữ ở CAM, bổ sung điều kiện hậu kiểm mới do CĐT nêu. Mục #9 HẠ TỪ ĐỎ XUỐNG CAM: Phụ lục 05 phí DVVH Q3 đã ký và đã được phê duyệt, phần còn mở chỉ là thực thu. Mục #15 HẠ TỪ ĐỎ XUỐNG CAM và đổi bản chất: cơ chế im lặng-là-đồng-thuận không thành lập vì CĐT đã phản hồi, nhưng khoản 11,14 tỷ đ nay ở trạng thái chưa chốt bằng gì cả. Mục #10 giữ ở ĐỎ và xấu thêm (16/18 chưa nhận, dòng cũ nhất 100 ngày). Mục #11 leo thang với công văn đòi nợ lần hai và tổng treo được xác định lại là 129.883.612 đ trước VAT. Mục #12, #13, #14, #16 giữ nguyên trạng thái mở — không có văn bản giải trình nào của TCKT trong kỳ, dù hạn yêu cầu là 23/09/2026, tức đã quá hạn 53 ngày. Ba mục MỚI: #17 (báo cáo lương T10 mâu thuẫn nội tại nhưng đã được phê duyệt — ĐỎ), #18 (ban hành ma trận phân quyền phê duyệt — ghi nhận TÍCH CỰC, nhưng phạm vi chưa trùm chi của Omni), #19 (Phụ lục 06 chưa ký, phí DVVH Q4 chưa có cơ sở pháp lý thanh toán — CAM). Nội dung mô tả tình trạng hồ sơ quan sát được, không kết luận về hành vi hay động cơ cá nhân; tài liệu đã ẩn danh.",
+ "flagsNote": "Kỳ này danh sách tăng từ 19 lên 23 mục: bốn mục MỚI (#20–#23) đều phát sinh từ hai nguồn của nửa sau tháng 11 — ảnh chụp báo cáo dòng tiền T7 trong thư mục Drive (17/11) và email triển khai rà soát hợp đồng của P.TCKT (27/11). Ba trong bốn mục mới là ĐỎ và cả ba đều là lỗi về CƠ CHẾ, không phải về con số: #20 kênh phát hành báo cáo không lưu vết, #21 phê duyệt hoàn tất sau khi tiền đã đi, #22 im lặng là xác nhận áp cho toàn bộ danh mục hợp đồng. #23 là rủi ro thanh khoản có ngày xác định: ~6,3 tỷ đ thuế gia hạn đáo hạn trong tháng 12/2026. Các mục #1–#7 là cảnh báo tồn đọng từ H1/2026; trong cửa sổ quét 16/11–01/12 không có hồ sơ mới làm thay đổi trạng thái đóng/mở của chúng, tuy #1 và #7 có thêm một mắt nối từ báo cáo T7 (khoản góp vốn 2,2 tỷ đ ngày 05/08 được theo dõi riêng để xử lý khoản Chủ tịch cho Omni vay). #9 giữ ở CAM nhưng xấu thêm về thực thu và phát sinh một mốc ngày chưa khớp (05/08 so với 24/08 và 02/11). #10 giữ ĐỎ và mở rộng sang trọn bốn kỳ T7–T10. #15 giữ ở CAM nhưng cơ chế mà nó cảnh báo đã tái xuất ở quy mô lớn hơn, nay tách thành #22. Không mục nào được HẠ CẤP hoặc ĐÓNG trong kỳ này.",
  "riskSummary": {
   "red": 7,
   "amber": 4,
   "yellow": 2,
   "score": 195,
   "scoreAfter": 90,
-  "note": "Thay đổi ròng kỳ này là kỳ đầu tiên KHÔNG đơn chiều xấu: HAI mục được HẠ CẤP (#9 phí DVVH Q3 đã có Phụ lục 05 ký và phê duyệt; #15 cơ chế im lặng-là-đồng-thuận không thành lập vì CĐT đã phản hồi), MỘT mục được ghi nhận tích cực (#18 ban hành ma trận phân quyền phê duyệt), nhưng HAI mục mới mở theo hướng xấu (#17 báo cáo lương T10 mâu thuẫn nội tại vẫn được phê duyệt trong ngày — ĐỎ; #19 Phụ lục 06 chưa ký nên phí DVVH Q4 chưa có cơ sở pháp lý thanh toán — CAM) và #10 tiếp tục xấu thêm. Hai yêu cầu giải trình gửi TCKT với hạn 23/09/2026 (cơ cấu chi phí nhân sự T8 và chênh lệch 937.506.440 đ) đến 15/11 vẫn KHÔNG có văn bản phản hồi — tức đã quá hạn 53 ngày. Điểm rủi ro gộp 195/90 GIỮ NGUYÊN và CHƯA được tái tính: Đăng ký rủi ro nguồn vẫn dừng ở bản 202606 và không có số tài chính thực tế mới (dòng tiền, PnL) để tính lại, nên con số này KHÔNG phản ánh tám mục #12–#19.",
-  "momNote": "So với bản chốt 01/11: kỳ giữa tháng 11 tách làm hai hướng rõ rệt. Về tuân thủ báo cáo, tiếp tục xấu và nay đã lan sang kỳ T10: số báo cáo đã đến hạn chưa nhận tăng từ 13/15 lên 16/18, dòng cũ nhất từ 86 lên 100 ngày, và PnL hai kỳ liên tiếp T9–T10 đều không về, khiến câu hỏi về chi phí nhân sự tháng 8 bước sang kỳ giám sát thứ ba mà vẫn không có tháng đối chứng. Về quản trị giao dịch với CĐT, kỳ này lại là kỳ TỐT NHẤT kể từ khi dashboard theo dõi: khoản doanh thu 40.253.699.290 đ của Q3 đã có Phụ lục 05 ký và phê duyệt sau 83 ngày treo, cấp có thẩm quyền phê duyệt ngân sách phía CĐT lần đầu được định danh, cơ chế chốt số liệu bằng im lặng đã không thành lập vì CĐT phản hồi ngày 02/11, và một ma trận phân quyền phê duyệt đã được ban hành. Đổi lại, khoản điều chỉnh 11.142.346.998 đ chuyển từ rủi ro “bị chốt bằng im lặng” sang rủi ro “không được chốt bằng gì cả”, với Phụ lục 06 vẫn là dự thảo sau 13 ngày và hai điểm bất đồng còn mở. Phát hiện nặng nhất của kỳ nằm ở nội bộ chứ không ở quan hệ với CĐT: một báo cáo làm căn cứ phê duyệt chi lương 5.789.554.587 đ được phê duyệt trong cùng ngày phát hành, trong khi tự nó chứa hai bản diễn giải lệch nhau 131 triệu đ và một dòng tổng bỏ sót 17.560.796 đ."
+  "note": "Thay đổi ròng kỳ này là XẤU MỘT CHIỀU, khác kỳ trước: bốn mục mới (#20–#23), ba trong đó ĐỎ, và không mục nào được hạ cấp hoặc đóng. Điểm đáng ghi nhận duy nhất là đã có một mốc tiền thực tế sau năm tháng — nhưng chính con số đó xấu (−23,0% trong một tháng) và chính cách nó đến lại là một cảnh báo ĐỎ mới (#20). Ba mục ĐỎ mới đều thuộc loại lỗi cơ chế phê duyệt và lưu vết, tức loại không tự khỏi theo thời gian và không xử lý được bằng nhắc hạn.",
+  "momNote": "So với bản chốt 15/11: kỳ này mất điểm sáng của nửa đầu tháng 11. Về tuân thủ, tỷ lệ nhận nhích từ 2/18 lên 3/20 nhưng KHÔNG vì TCKT phát hành thêm báo cáo nào trong cửa sổ quét — chỉ vì một báo cáo cũ của kỳ T7 được ghi nhận muộn 102 ngày qua một ảnh chụp; dòng cũ nhất tăng từ 100 lên 116 ngày và chuỗi PnL đứt từ hai kỳ lên ba kỳ. Về thanh khoản, lần đầu sau năm tháng có số thực tế để thay cho ước tính: tiền sẵn có 31/07/2026 là ~29,92 tỷ đ, thấp hơn ước tính kế hoạch mà trang này mang suốt bốn kỳ (~33,81 tỷ đ) khoảng 3,89 tỷ đ, kéo số tháng cầm cự gồm thuế và capex từ ~3,49 xuống ~3,09 tháng. Về kiểm soát, hai cơ chế được đóng ở kỳ trước nay bị bù lại bằng ba cơ chế hỏng mới (#20, #21, #22), và lần đầu tiên có một nghĩa vụ tiền mặt với ngày xác định trong vòng một tháng (~6,3 tỷ đ thuế gia hạn, #23) mà không có số dư tiền nào đủ mới để đánh giá."
  },
  "actions": [
   {
    "n": 1,
    "level": "red",
    "tag": "RẤT KHẨN",
-   "due": "18/11/2026",
-   "t": "Phát văn bản chính thức yêu cầu TCKT phát hành NGAY 16 báo cáo còn thiếu của các kỳ T7, T8, T9 và T10/2026 — gồm toàn bộ nhóm dòng tiền và so sánh ngân sách của cả bốn kỳ, cùng PnL kỳ T9 và T10. Dòng quá hạn lâu nhất là 100 ngày. Kèm yêu cầu một lịch cam kết mới có ghi người chịu trách nhiệm cho từng báo cáo, và nêu rõ rằng bốn kỳ liên tiếp không có báo cáo dòng tiền đã khiến mọi chỉ số thanh khoản của Công ty không thể giám sát được từ 30/06/2026."
+   "due": "02/12/2026",
+   "t": "Rà soát danh mục hợp đồng của Omni và phản hồi P.TCKT TRƯỚC 03/12/2026. Đây là hạn gấp nhất của kỳ: sau mốc đó, im lặng được coi là Omni xác nhận danh mục 'đầy đủ, chính xác', hợp đồng bị bỏ sót có thể bị tạm dừng thanh toán và trách nhiệm chậm trễ thuộc bộ phận. Mở hai tệp danh mục đính kèm email 27/11, đối chiếu với danh mục hợp đồng Omni đang thực hiện, và phản hồi bằng văn bản kể cả khi không có chỉnh sửa — không để trống."
   },
   {
    "n": 2,
    "level": "red",
    "tag": "RẤT KHẨN",
-   "due": "18/11/2026",
-   "t": "Đính chính báo cáo chi phí lương tháng 10/2026 và rà soát lại quy trình trình ký lương: thống nhất một bản diễn giải duy nhất (hiện có hai bản lệch nhau 5 người nghỉ việc và 131 triệu đ chi phí), sửa dòng “Tổng tiền thanh toán” đang ghi 5.771.993.791 đ thành tổng thực chi 5.789.554.587 đ, và bổ sung một bước soát xét số học độc lập TRƯỚC khi trình ký. Báo cáo này đã được phê duyệt trong cùng ngày phát hành, lặp lại đúng mẫu hình ba lỗi của bảng lương tháng 7/2026."
+   "due": "05/12/2026",
+   "t": "Quy định kênh phát hành báo cáo tài chính định kỳ bằng văn bản: yêu cầu TCKT phát hành cả 5 báo cáo cam kết qua hộp thư hoặc thư mục Drive 09 TCKT, dưới dạng tệp gốc có dấu thời gian, và chấm dứt việc phát hành qua kênh chat không lưu vết. Căn cứ: báo cáo dòng tiền T7 soạn 05/08 nhưng KSNB chỉ thấy ngày 17/11 qua một ảnh chụp, và hộp thư không có báo cáo dòng tiền nào từ 04/05/2026 (cảnh báo #20)."
   },
   {
    "n": 3,
    "level": "red",
    "tag": "RẤT KHẨN",
-   "due": "20/11/2026",
-   "t": "Chốt Phụ lục số 06 điều chỉnh phí DVVH Q4/2026 bằng văn bản ký hai bên trước khi xuất bất kỳ hóa đơn điều chỉnh nào, và giải quyết dứt điểm hai điểm CĐT chưa đồng ý từ 02/11: (a) đề nghị có quyết định ở cấp Tập đoàn cho cơ chế Omni giữ lại 10% ngân sách đã duyệt cộng thuế TNDN — là cơ sở tính giá trị giữ lại Vinh 16.399.532.471 đ và Long An 6.698.305.273 đ; (b) đề nghị đổi tỷ lệ phân bổ chi phí khối Back từ 50:50 sang tỷ lệ chi phí thực tế phát sinh. Phụ lục 06 là cơ sở pháp lý để thanh toán toàn bộ phí Q4 34.022.787.662 đ trước VAT và đến nay đã 13 ngày vẫn là dự thảo."
+   "due": "05/12/2026",
+   "t": "Yêu cầu TCKT xác nhận bằng văn bản kế hoạch chi trả ~6,3 tỷ đ thuế đã gia hạn đáo hạn tháng 12/2026 (GTGT T7–T9 hạn 21/12 khoảng 4,3 tỷ đ; TNDN tạm tính Q3 hạn 30/12 khoảng 2 tỷ đ), kèm số dư tiền thực tế tại 30/11/2026 và tình trạng sổ tiết kiệm 5 tỷ đ đã đáo hạn 15/11/2026 (tái tục hay đã rút, và lãi thực nhận). Không có số dư tiền nào sau 31/07/2026 để tự đánh giá (cảnh báo #23)."
   },
   {
    "n": 4,
    "level": "red",
    "tag": "RẤT KHẨN",
-   "due": "20/11/2026",
-   "t": "Nhắc lại hai yêu cầu giải trình đã QUÁ HẠN 53 ngày (hạn cũ 23/09/2026): cơ cấu chi phí nhân sự tháng 8 (71,52% doanh thu) và chênh lệch 937.506.440 đ giữa chi phí nhân sự T7 trên PnL và trên báo cáo lương. Nếu không có phản hồi bằng văn bản, leo thang lên TGĐ và đưa vào chương trình họp HĐQT gần nhất. Đồng thời xác nhận hai yêu cầu này đã thực sự được phát hành thành văn bản chính thức hay chưa — đây là điều kiện để kết luận “không phản hồi”."
+   "due": "08/12/2026",
+   "t": "Phát văn bản chính thức yêu cầu TCKT phát hành NGAY 17 báo cáo còn thiếu của các kỳ T7, T8, T9 và T10/2026, kèm mốc cam kết mới cho từng báo cáo và lý do chậm của từng báo cáo. Tại 01/12 có 20 dòng đã đến hạn, 17 chưa nhận, dòng cũ nhất quá hạn 116 ngày; ba kỳ PnL liên tiếp không về."
   },
   {
    "n": 5,
-   "level": "amber",
-   "tag": "KHẨN",
-   "due": "22/11/2026",
-   "t": "Xác nhận đã THỰC THU bao nhiêu trong phí DVVH Q3/2026 (40.253.699.290 đ trước VAT). Phần phê duyệt nay đã rõ — Phụ lục 05 đã ký và được phê duyệt — nên yêu cầu thu hẹp lại đúng vào dòng tiền: lệnh giải ngân đã phát hành chưa, đã thu về bao nhiêu và vào ngày nào. Kèm theo, yêu cầu thuyết minh khoản “phí DVVH điều chỉnh giảm Q3.26 — phần thiếu” 75.133.585 đ xuất hiện ở cột tính phí Q4 của Vinh."
+   "level": "red",
+   "tag": "RẤT KHẨN",
+   "due": "08/12/2026",
+   "t": "Làm rõ phạm vi luồng phê duyệt thanh toán thuế: yêu cầu TCKT liệt kê toàn bộ các khoản thuế đã nộp năm 2026 kèm cấp phê duyệt thực tế và thời điểm phê duyệt so với thời điểm chi, bắt đầu từ khoản TNDN Q2/2026 2.000.000.000 đ nộp ngày 02/11 có hồ sơ phê duyệt hoàn tất sau khi chi (cảnh báo #21). Chốt luồng mới bằng văn bản, không bằng thỏa thuận qua chat."
   },
   {
    "n": 6,
    "level": "amber",
    "tag": "KHẨN",
-   "due": "22/11/2026",
-   "t": "Đối chiếu Phụ lục 01 của Ma trận phân quyền phê duyệt ban hành 06/11 với quy chế phê duyệt chi nội bộ của Omni, và trả lời dứt điểm một câu hỏi: ma trận này có áp cho các khoản chi của chính Omni hay chỉ cho hoạt động đầu tư và kinh doanh thương mại, dịch vụ của hai pháp nhân phía CĐT. Đây là điều kiện để biết cảnh báo #2 (90 giao dịch từ 500 triệu đ trong H1/2026 chưa đối chiếu được hồ sơ phê duyệt) và #3 (capex ngoài kế hoạch 1.525.120.000 đ) có được khép lại hay không."
+   "due": "10/12/2026",
+   "t": "Đối chiếu ba mốc đang xung đột của phụ lục phí DVVH Q3/2026: báo cáo dòng tiền T7 nói thủ tục điều chỉnh hoàn tất ngày 05/08/2026, trang này đang dùng mốc chốt giá 24/08/2026, và KTT xác nhận đã ký và phê duyệt ngày 02/11/2026. Yêu cầu bản Phụ lục 05 đã ký để xác định đây là một hay nhiều văn bản, ngày ký thật và người ký hai bên (cảnh báo #9)."
   },
   {
    "n": 7,
    "level": "amber",
    "tag": "KHẨN",
-   "due": "25/11/2026",
-   "t": "Yêu cầu giải trình phần VƯỢT ngân sách của Văn phòng HO luỹ kế T1–T9: 11.030.252.379 đ trên ngân sách 9.426.958.211 đ (117,0%, vượt 1.603.294.168 đ), phân rã theo nhóm chi phí. Câu hỏi nay sắc hơn vì báo cáo lương T10 cho thấy chi phí lương khối hỗ trợ nằm DƯỚI AOP 495.648.945 đ — nghĩa là phần vượt của HO không đến từ lương, và cần biết nó đến từ đâu."
+   "due": "10/12/2026",
+   "t": "Xác nhận đã THỰC THU bao nhiêu trong phí DVVH Q3/2026 (40.253.699.290 đ trước VAT) và thu nốt 3,2 tỷ đ phí DVVH Q2 mà một CĐT còn nợ từ 03/08/2026. Báo cáo T7 xác nhận tháng 7 không thu được đồng phí DVVH nào, nên đây là khoản thu lớn nhất chưa có tiến triển quan sát được."
   },
   {
    "n": 8,
-   "level": "info",
-   "tag": "TRUNG BÌNH",
-   "due": "25/11/2026",
-   "t": "Xử lý công văn đòi nợ lần hai của đối tác môi giới ngày 04/11 (hóa đơn số 0000004, 45.311.596 đ gồm VAT): trước tiên xác định pháp nhân nào có nghĩa vụ thanh toán — công văn gửi tới pháp nhân phía CĐT là bên ký hợp đồng tư vấn, Omni chỉ nhận CC — rồi mới kết luận khoản này có thuộc công nợ của Omni hay không. Tổng giá trị đang treo với đối tác này là 129.883.612 đ trước VAT, cao hơn con số 88.691.252 đ theo dõi ở các kỳ trước. Hoàn tất hoặc trả lời chính thức về bốn điều kiện hồ sơ còn thiếu, trong đó có bằng chứng giới thiệu khách theo Điều 3.2."
+   "level": "amber",
+   "tag": "KHẨN",
+   "due": "12/12/2026",
+   "t": "Nhắc lại hai yêu cầu giải trình đã QUÁ HẠN 69 ngày (hạn cũ 23/09/2026): cơ cấu chi phí nhân sự tháng 8/2026 và khoản cho vay 20 tỷ đ. Đồng thời xác nhận hai yêu cầu này đã được phát hành thành văn bản chính thức hay chưa — nếu chưa, phát hành ngay, vì 69 ngày không phản hồi có thể một phần do văn bản yêu cầu chưa tồn tại."
   },
   {
    "n": 9,
-   "level": "info",
-   "tag": "TRUNG BÌNH",
-   "due": "30/11/2026",
-   "t": "Yêu cầu cập nhật Đăng ký rủi ro (bản nguồn vẫn dừng ở 202606) để tái tính điểm rủi ro gộp, bổ sung tám mục #12–#19 hiện chưa được phản ánh trong con số 195/90 đang hiển thị, và phản ánh cả hai mục vừa được hạ cấp (#9, #15)."
+   "level": "amber",
+   "tag": "KHẨN",
+   "due": "12/12/2026",
+   "t": "Mở Phụ lục 01 của Ma trận phân quyền phê duyệt ban hành 06/11 và đối chiếu ngưỡng phê duyệt theo giá trị với hai khoản của kỳ này: thanh toán thuế 2.000.000.000 đ (#21) và các hợp đồng trong danh mục rà soát (#22). Chưa mở phụ lục này thì chưa kết luận được khoản nào vượt thẩm quyền."
   },
   {
    "n": 10,
    "level": "info",
    "tag": "TRUNG BÌNH",
-   "due": "30/11/2026",
-   "t": "CHUYỂN TIẾP (chưa thực hiện từ ba kỳ trước): đưa vốn điều lệ góp thiếu 6,57 tỷ đ (cổ đông 65%) và mô hình chi hộ CĐT chưa có hợp đồng ủy quyền vào chương trình họp HĐQT gần nhất, kèm ý kiến pháp chế về hậu quả pháp lý. Dự thảo văn bản yêu cầu TCKT giải trình khoản cho vay 20 tỷ đ ở phần phụ lục cũng đã treo hơn ba tháng chưa phát hành."
+   "due": "15/12/2026",
+   "t": "Chốt Phụ lục số 06 điều chỉnh phí DVVH Q4/2026 bằng văn bản ký hai bên trước khi xuất thêm hóa đơn Q4, và xử lý công văn đòi nợ lần hai của đối tác môi giới ngày 04/11 (hóa đơn số 0000004, 45.311.596 đ; tổng treo 129.883.612 đ trước VAT) — trước hết là xác định pháp nhân có nghĩa vụ thanh toán."
+  },
+  {
+   "n": 11,
+   "level": "info",
+   "tag": "TRUNG BÌNH",
+   "due": "20/12/2026",
+   "t": "Yêu cầu cập nhật Đăng ký rủi ro (bản nguồn vẫn dừng ở 202606) để tái tính điểm rủi ro gộp 195/90, nay đã không phản ánh các mục #12–#23; và đưa vốn điều lệ góp thiếu 6,57 tỷ đ vào theo dõi, có tính đến khoản góp vốn 2,2 tỷ đ ngày 05/08/2026 mà báo cáo T7 nêu."
   }
  ],
- "actionsExtra": "Khác với hai kỳ trước, kỳ này CÓ điểm sáng để ghi nhận, và đáng ghi nhận cụ thể. Thứ nhất, khoản doanh thu 40,25 tỷ đ của Q3 đã có phụ lục ký và phê duyệt sau 83 ngày treo — cho thấy việc KSNB kiên trì nêu một khoản treo qua nhiều kỳ có tác dụng. Thứ hai, cơ chế chốt số liệu bằng im lặng đã không thành lập vì phía CĐT phản hồi, nên rủi ro mà kỳ trước cảnh báo đã không xảy ra. Thứ ba, ma trận phân quyền phê duyệt được ban hành kèm cơ chế duy trì và rà soát. Thứ tư, Bảng kiểm tuân thủ tháng 10 tạo ra một chuỗi xử lý thực chất có phản hồi của PTGĐ TT, GĐ và pháp chế trong vòng tám ngày. Đối chiếu bốn điểm này với tình trạng báo cáo tài chính cho thấy vấn đề KHÔNG nằm ở năng lực phát hành văn bản của công ty: trong cùng cửa sổ 14 ngày, bộ phận pháp chế, P.HCNS và phía CĐT đều phát hành đúng hạn và phản hồi lẫn nhau, còn nhóm báo cáo tài chính định kỳ của TCKT không phát hành một văn bản nào. Đề nghị trọng tâm của kỳ tới giữ nguyên và thu hẹp: gán người chịu trách nhiệm cho từng báo cáo tài chính định kỳ và theo dõi bằng chính bảng tuân thủ này, đồng thời bổ sung một bước soát xét số học độc lập trước khi trình ký mọi báo cáo dùng làm căn cứ phê duyệt chi.",
+ "actionsExtra": "Khác với kỳ 15/11, kỳ này KHÔNG có chốt kiểm soát nào được đóng, nên phần ghi nhận rất ngắn và cần nói thẳng điều gì đáng ghi nhận. Có ba việc: thứ nhất, khoản thuế TNDN tạm tính Q2/2026 2 tỷ đ được nộp ĐÚNG HẠN 02/11 và ĐÚNG số đã báo cáo trước đó — về nghĩa vụ với cơ quan thuế thì đạt, vấn đề chỉ ở trình tự phê duyệt. Thứ hai, chính KTT là người chủ động đề xuất đổi luồng phê duyệt thanh toán thuế để đi qua PTGĐ TT trước — một đề xuất đúng hướng, và việc cần làm là chốt nó thành văn bản thay vì để ở dạng trao đổi. Thứ ba, việc xin gia hạn thuế theo Nghị định 245/2026/NĐ-CP đã được thực hiện và được chấp thuận, giúp dời khoảng 8,3 tỷ đ nghĩa vụ thuế ra khỏi giai đoạn thanh khoản thấp giữa năm — đây là một quyết định quản trị dòng tiền tốt, nhưng hệ quả là khoảng 6,3 tỷ đ dồn vào tháng 12/2026 và đó là lý do cảnh báo #23 ở mức ĐỎ. Ngược lại, điều cần nói rõ về phía xấu: ba trong bốn cảnh báo mới của kỳ là lỗi CƠ CHẾ — kênh phát hành không lưu vết, phê duyệt sau khi chi, và im lặng được coi là xác nhận. Loại lỗi này không giảm theo thời gian và không xử lý được bằng việc nhắc hạn báo cáo; nó cần một văn bản quy định và một người chịu trách nhiệm cho từng luồng. Thứ tự ưu tiên của kỳ này vì vậy đảo so với các kỳ trước: việc gấp nhất không phải đòi báo cáo, mà là phản hồi danh mục hợp đồng trước 03/12 và chốt kế hoạch chi trả ~6,3 tỷ đ thuế tháng 12.",
  "sources": [
-  "Hộp thư Outlook của PTGĐ TT, quét 02/11/2026 – 15/11/2026 bằng nhiều truy vấn độc lập: theo người gửi phụ trách báo cáo tài chính; theo từ khóa báo cáo dòng tiền / PnL / kết quả kinh doanh / so sánh ngân sách thực tế; theo từ khóa thuế / kiểm toán / quyết toán / hóa đơn. Kết quả: KHÔNG có báo cáo tài chính định kỳ nào từ TCKT, và KHÔNG có email nào từ cơ quan thuế hay đơn vị kiểm toán trong cửa sổ. Truy vấn theo người gửi phụ trách báo cáo tài chính mở rộng về 25/10 chỉ trả về chuỗi email ngân sách Q4, không có báo cáo nào.",
-  "Thư mục Drive 09 TCKT, phân giải theo folderId (không theo đường dẫn): liệt kê toàn bộ nội dung. File mới nhất trong thư mục vẫn là bản ngày 25/09/2026 — KHÔNG có file nào được tạo mới sau mốc đó, tức kênh Drive từng dùng để phát hành PnL T7/T8 không được dùng lần nào trong kỳ. Tìm bổ sung trên toàn Drive theo từ khóa PnL / Cashflow / dòng tiền / ngân sách / BOD / Kết quả Kinh doanh với mốc sửa đổi sau 01/10/2026 — không có báo cáo TCKT mới nào.",
-  "Nhóm chat Teams mà PTGĐ TT là thành viên: tìm trong cửa sổ quét theo từ khóa PnL / dòng tiền / kết quả kinh doanh / báo cáo / ngân sách — KHÔNG có kết quả. Kênh này được kiểm tra vì PnL T7/T8 từng được phát hành qua một nhóm chat báo cáo tài chính.",
-  "Chuỗi email “Cập nhật ngân sách vận hành Q4/2026 theo tiến độ bàn giao mới”, hai thư mới trong kỳ ngày 02/11/2026: phản hồi của KT trưởng phía CĐT (hai điểm chưa đồng ý) và thư trả lời của KTT cùng ngày (xác nhận Phụ lục 05 đã ký và phê duyệt, gửi dự thảo Phụ lục 06, dẫn thẩm quyền của TGĐ phía CĐT theo biên bản họp HĐTV). Đây là nguồn của toàn bộ nội dung về phê duyệt phí DVVH Q3, trạng thái Phụ lục 06 và hai điểm bất đồng còn mở.",
-  "Báo cáo chi phí lương tháng 10/2026 của P.HCNS, phát hành và được phê duyệt ngày 05/11/2026 (hộp thư Outlook). Nguồn của định biên 532 người, AOP luỹ kế 103.630.579.111 đ, thực tế luỹ kế 57.649.030.818 đ, số chi phí nhân sự T9 và T10 theo kênh báo cáo lương, bảng kê chi phí đi lương, và của cảnh báo #17.",
-  "Quyết định ban hành Ma trận phân quyền phê duyệt đối với hoạt động đầu tư và kinh doanh thương mại, dịch vụ — hai quyết định song số của hai pháp nhân phía CĐT, P.HCNS phát hành tới 21 người nhận trong Omni ngày 06/11/2026, kèm hai tệp PDF quyết định. Chỉ đọc phần thân quyết định; Phụ lục 01 chứa ma trận chi tiết CHƯA mở.",
-  "Công văn đề nghị thanh toán khoản công nợ đã quá hạn lần hai do đối tác môi giới phát hành ngày 04/11/2026 (bản scan qua email, bản cứng gửi tới văn phòng), nêu hóa đơn số 0000004 và số tiền 45.311.596 đ; cùng luồng email gốc chứa các giá trị nghiệm thu 14.781.875 đ, 73.909.377 đ và phí giao dịch thành công 41.192.360 đ trước VAT dùng để kiểm tra lại phép tính.",
-  "Bảng kiểm tuân thủ tháng 10/2026 do bộ phận pháp chế phát hành 02/11/2026 và chuỗi phản hồi 03/11, 06/11, 10/11; báo cáo họp giao ban tháng 11/2026 (họp 03/11, phát hành 06/11). Ghi nhận đã phát hành và có chuỗi xử lý; chưa rà soát nội dung chi tiết.",
-  "Email cam kết lịch báo cáo của KTT ngày 24/07/2026 (5 báo cáo, hạn ngày 7 / 15 / 18 hằng tháng) — căn cứ của đồng hồ tuân thủ 20 dòng, trong đó 18 dòng đã đến hạn tại ngày chốt.",
-  "Các mốc tài chính thực tế gần nhất giữ nguyên từ các kỳ trước: file Cashflow / PnL / Kế hoạch dòng tiền / Đăng ký rủi ro bản 202606 — chưa có bản cập nhật cho T7, T8, T9, T10 hay T11/2026.",
-  "Toàn bộ số ngày trễ, tỷ lệ % và tổng cộng của kỳ này được tính lại độc lập bằng script từ ngày chốt 15/11/2026 (Asia/Saigon): 20 dòng tuân thủ với 18 dòng đã đến hạn và 16 dòng chưa nhận, dòng cũ nhất 100 ngày; mốc tiền 30/06/2026 cũ 138 ngày; phí DVVH Q3 chốt giá 24/08 đã 83 ngày; yêu cầu giải trình hạn 23/09 quá hạn 53 ngày; hóa đơn môi giới 45.311.596 đ chia 1,1 ra đúng 41.192.360 đ và bằng 35.244.800 + 5.947.560 đ; tổng treo môi giới 88.691.252 + 41.192.360 = 129.883.612 đ trước VAT; định biên 13 + 352 + 167 = 532 người khớp dòng tổng; AOP trừ thực tế 103.630.579.111 − 57.649.030.818 = 45.981.548.293 đ so với cột luỹ kế ghi 45.981.548.292 đ; tổng thực chi đi lương 5.766.953.051 + 5.040.740 + 17.560.796 = 5.789.554.587 đ so với dòng tổng ghi 5.771.993.791 đ. Ba điểm lệch 1 đ do làm tròn trong bảng gốc đã ghi nhận, không trọng yếu."
+  "Thư mục Drive 09 TCKT, phân giải theo folderId (không theo đường dẫn): liệt kê toàn bộ nội dung. HAI tệp MỚI được tạo ngày 17/11/2026, cả hai là ảnh chụp và cả hai đều được đọc nội dung. Tệp thứ nhất là ảnh chụp BÁO CÁO DÒNG TIỀN THÁNG 7/2026 của P.TCKT gửi Ban Giám Đốc — nguồn duy nhất của: số dư tiền 31/07/2026 là 4,92 tỷ đ, tiền gửi tiết kiệm 25 tỷ đ gồm năm sổ mỗi sổ 5 tỷ đ với tổng lãi dự kiến 661 triệu đ, thu nhập lãi tiết kiệm đến 31/07/2026 là 327 triệu đ, ba mốc gia hạn thuế theo Nghị định 245/2026/NĐ-CP, việc hai CĐT không trả phí DVVH trong tháng 7, khoản 1,5 tỷ đ phí DVVH Q2 trả ngày 03/08 còn nợ 3,2 tỷ đ, việc hoàn tất thủ tục điều chỉnh phí DVVH Q3 ngày 05/08, và khoản góp vốn 2,2 tỷ đ ngày 05/08. Tệp thứ hai là ảnh chụp trao đổi kèm Đề nghị thanh toán số hiệu OMNI-FA-07 — nguồn của toàn bộ nội dung cảnh báo #21. Ngoài hai tệp này, thư mục KHÔNG có tệp nào khác được tạo sau 25/09/2026.",
+  "Hộp thư Outlook của PTGĐ TT, quét 16/11/2026 – 01/12/2026 bằng nhiều truy vấn độc lập: theo người gửi phụ trách báo cáo tài chính; theo từ khóa báo cáo dòng tiền / PnL / kết quả kinh doanh / so sánh ngân sách thực tế; theo từ khóa thuế / kiểm toán / quyết toán / cơ quan thuế / thanh tra; và liệt kê toàn bộ thư đến trong cửa sổ (53 thư, đã phân trang hết). Kết quả: KHÔNG có báo cáo tài chính định kỳ nào từ TCKT và KHÔNG có thư nào từ cơ quan thuế hay đơn vị kiểm toán. Truy vấn theo người gửi phụ trách báo cáo tài chính trong cửa sổ không trả về kết quả nào.",
+  "Kiểm tra đối chứng về kênh phát hành: truy vấn hộp thư theo cụm 'BÁO CÁO DÒNG TIỀN' trên toàn bộ lịch sử hộp thư. Thư gần nhất mang báo cáo dòng tiền là ngày 04/05/2026 (báo cáo dòng tiền đến T4.2026); không có thư nào mang báo cáo dòng tiền kỳ T7 hay bất kỳ kỳ nào sau T4/2026. Đây là căn cứ của cảnh báo #20: báo cáo T7 đã tới Ban điều hành qua một kênh ngoài hộp thư.",
+  "Email P.TCKT ngày 27/11/2026 'Phối hợp rà soát hợp đồng và triển khai thẩm định giá Nhà cung cấp', gửi các bộ phận vận hành với PTGĐ TT nhận CC, kèm hai tệp danh mục hợp đồng 2025–2026 cho hai dự án. Đọc toàn văn thân email; hai tệp đính kèm CHƯA mở. Nguồn của cảnh báo #22 và hành động #1.",
+  "Nhóm chat Teams mà PTGĐ TT là thành viên: tìm trong cửa sổ quét theo từ khóa PnL / dòng tiền / kết quả kinh doanh / báo cáo / ngân sách — KHÔNG có kết quả. Kênh này được kiểm tra vì PnL T7/T8 từng được phát hành qua một nhóm chat báo cáo tài chính; kết quả rỗng cho thấy nhóm chat đó không nằm trên Teams.",
+  "Luồng trình ký điện tử trong hộp thư, cửa sổ 16/11–01/12: Đề nghị thanh toán thuế GTGT tháng 10/2026 trình ký ngày 19/11, cùng khoảng 15 đề nghị thanh toán và tạm ứng khác của Khối HO. Chỉ ghi nhận có luồng trình ký và tên nội dung; KHÔNG quan sát được số tiền trong các tài liệu này.",
+  "Báo cáo họp giao ban tháng 11/2026 phát hành 17/11/2026 (họp ngày 17/11) và báo cáo sitecheck các tuần 01–04 tháng 11. Ghi nhận đã phát hành; nội dung giao ban nằm sau một đường dẫn tài liệu, không có trong thân email, nên chưa đọc được.",
+  "Email cam kết lịch báo cáo của KTT ngày 24/07/2026 (5 báo cáo, hạn ngày 7 / 15 / 18 hằng tháng) — căn cứ của đồng hồ tuân thủ 25 dòng, trong đó 20 dòng đã đến hạn tại ngày chốt 01/12/2026.",
+  "Các mốc tài chính giữ nguyên từ các kỳ trước: file Cashflow / PnL / Kế hoạch dòng tiền / Đăng ký rủi ro bản 202606; báo cáo chi phí lương tháng 10/2026 của P.HCNS (05/11); công văn đòi nợ lần hai của đối tác môi giới (04/11); Quyết định ban hành Ma trận phân quyền phê duyệt (06/11, Phụ lục 01 chưa mở). Không có bản cập nhật nào cho các nguồn này trong cửa sổ quét.",
+  "Toàn bộ số ngày trễ, tỷ lệ và số liệu phái sinh của kỳ này được tính lại độc lập bằng script từ ngày chốt 01/12/2026 (Asia/Saigon): 25 dòng tuân thủ với 20 dòng đã đến hạn, 3 dòng đã nhận và 17 dòng chưa nhận, dòng cũ nhất 116 ngày; BC dòng tiền T7 nhận muộn 102 ngày (07/08 → 17/11); mốc tiền 31/07/2026 cũ 123 ngày và mốc dòng tiền thực chất 30/06/2026 cũ 154 ngày; phí DVVH Q3 chốt giá 24/08 đã 99 ngày; yêu cầu giải trình hạn 23/09 quá hạn 69 ngày; hạn rà soát hợp đồng 03/12 còn 2 ngày. Về tiền: 4,92 + 25 = 29,92 tỷ đ; 29.920.000.000 − 38.876.331.030 = −8.956.331.030 đ tức −23,0%; so cột kế hoạch 33.807.606.624 đ thì thấp hơn 3.887.606.624 đ; cầm cự 29,92 tỷ ÷ 6,97 tỷ = 4,29 tháng và ÷ 9,68 tỷ = 3,09 tháng; thuế gia hạn đáo hạn tháng 12: 4,3 + 2 = 6,3 tỷ đ."
  ],
  "limits": [
-  "Toàn bộ số liệu dòng tiền THỰC TẾ của tháng 7, 8, 9, 10 và 11/2026 — TCKT chưa phát hành báo cáo nào trong bốn kỳ liên tiếp. Tiền sẵn có, số tháng cầm cự và mọi chỉ số thanh khoản trên trang này vẫn là số 30/06/2026, đã cũ 138 ngày.",
-  "PnL tháng 9, 10 và 11/2026 — chưa phát hành; không có doanh thu, chi phí hay lợi nhuận của ba tháng này để đưa vào chuỗi MoM, nên không tính được tỷ lệ chi phí nhân sự trên doanh thu cho bất kỳ tháng nào sau tháng 8.",
-  "Phụ lục số 05 điều chỉnh phí DVVH Q3/2026 — KSNB chỉ quan sát được lời xác nhận trong thư KTT ngày 02/11 rằng phụ lục đã được ký và phê duyệt; CHƯA đọc được bản phụ lục đã ký, chưa biết ngày ký, người ký hai bên, và chưa thấy lệnh giải ngân hay số thực thu tương ứng. Việc hạ cảnh báo #9 từ ĐỎ xuống CAM dựa trên lời xác nhận này, không dựa trên chứng từ gốc.",
-  "Phụ lục 01 của Ma trận phân quyền phê duyệt ban hành 06/11 — CHƯA mở. Vì vậy không biết ngưỡng phê duyệt theo giá trị trong ma trận là bao nhiêu, cũng không biết ma trận có áp cho các khoản chi của chính Omni hay chỉ cho hoạt động đầu tư và kinh doanh thương mại, dịch vụ của hai pháp nhân phía CĐT. Cảnh báo #2 và #3 vì vậy vẫn mở.",
-  "Dự thảo Phụ lục số 06 điều chỉnh phí DVVH Q4/2026 đính kèm thư 02/11 — CHƯA mở để đối chiếu với các số phí Q4 đang hiển thị trên trang này.",
-  "File đính kèm email ngân sách ngày 26/10 (sheet “3. Phí DVVH sau điều chỉnh”) — vẫn CHƯA mở. Cách hình thành khoản điều chỉnh giảm 9.186.187.803 đ (Vinh) và 1.956.159.193 đ (Long An) vẫn chưa truy được.",
-  "Số chi phí nhân sự tháng 9 (~7,097 tỷ đ) và tháng 10 (~6,744 tỷ đ) chỉ có ở dạng làm tròn đến triệu đồng trong phần diễn giải của báo cáo lương, không có số đầy đủ đến đơn vị đồng; và chính hai con số này nằm trong bản diễn giải mâu thuẫn với bảng tổng hợp (xem cảnh báo #17), nên KHÔNG dùng làm căn cứ cho bất kỳ tỷ lệ nào.",
-  "Cơ cấu phần vượt ngân sách 1.603.294.168 đ của Văn phòng HO theo nhóm chi phí — bảng nguồn chỉ có số tổng theo đơn vị. Báo cáo lương T10 chỉ loại trừ được giả thuyết “vượt vì lương”, không chỉ ra được phần vượt đến từ đâu.",
-  "Pháp nhân có nghĩa vụ thanh toán khoản phí môi giới — công văn gửi tới pháp nhân phía CĐT là bên ký hợp đồng tư vấn, Omni nhận CC, nên chưa kết luận được khoản 129.883.612 đ trước VAT có thuộc công nợ của Omni hay không.",
-  "Nội dung chi tiết của Bảng kiểm tuân thủ tháng 10 và báo cáo họp giao ban tháng 11 — chỉ ghi nhận đã phát hành và có chuỗi phản hồi, chưa đọc để đối chiếu với các phát hiện trên trang này, nên chưa biết tình trạng chậm báo cáo tài chính có được nêu ở hai văn bản đó hay không.",
-  "Hai yêu cầu giải trình gửi TCKT với hạn 23/09/2026 — vẫn chưa xác nhận được chúng đã được phát hành thành văn bản chính thức hay chưa, nên việc “không có phản hồi” sau 53 ngày có thể một phần do văn bản yêu cầu chưa được phát hành.",
-  "Nhóm chat báo cáo tài chính đã dùng để phát hành PnL ở kỳ tháng 9: nếu nhóm này không nằm trên Teams thì nằm NGOÀI phạm vi quan sát được. Kết luận “kỳ T10 không có báo cáo nào” dựa trên ba kênh kiểm tra được là Outlook, thư mục Drive 09 TCKT và Teams.",
-  "Các cảnh báo đỏ tồn đọng #1–#7 không có dữ liệu mới trong kỳ để cập nhật trạng thái đóng/mở.",
-  "Điểm rủi ro gộp 195/90 CHƯA được tái tính: Đăng ký rủi ro nguồn vẫn là bản 202606 và không có số tài chính thực tế mới để tính lại, nên con số này không phản ánh các mục #12–#19 cũng như hai mục vừa được hạ cấp."
+  "Số tiền thực tế 31/07/2026 chỉ đọc được qua ẢNH CHỤP báo cáo, không phải tệp gốc, và báo cáo chỉ ghi số làm tròn (4,92 tỷ đ; 25 tỷ đ; 327 triệu đ; 661 triệu đ). Vì vậy KHÔNG có số đến đơn vị đồng cho mốc 31/07, mọi số phái sinh từ nó (chênh lệch −8,96 tỷ đ, số tháng cầm cự ~4,29 và ~3,09) là số XẤP XỈ, và không dùng chúng cho bất kỳ tỷ lệ nào cần độ chính xác cao.",
+  "Báo cáo dòng tiền T7 KHÔNG có tổng thu và tổng chi tháng 7, chỉ có số dư cuối kỳ. Vì vậy dòng tiền thực chất tháng 7 vẫn CHƯA tính được, phần chênh 3,89 tỷ đ so với kế hoạch chưa truy được về khoản mục nào, và mốc dòng tiền thực chất gần nhất vẫn là tháng 6/2026, đã cũ 154 ngày.",
+  "Báo cáo dòng tiền T7 không tách tiền mặt khỏi tiền gửi ngân hàng, nên cột 31/07 thực tế của bảng cấu phần tiền phải gộp hai dòng; không so sánh được riêng tiền mặt với mốc 30/06 (44.310.000 đ).",
+  "Số dư tiền thực tế của 31/08, 30/09, 31/10 và 30/11/2026 — vẫn KHÔNG CÓ. Mốc tiền mới nhất là 31/07/2026, đã cũ 123 ngày, nên không đánh giá được khả năng chi trả ~6,3 tỷ đ thuế đáo hạn trong tháng 12/2026 (cảnh báo #23).",
+  "PnL tháng 9, 10 và 11/2026 — chưa phát hành. Không có doanh thu, chi phí hay lợi nhuận của ba tháng này, nên không tính được tỷ lệ chi phí nhân sự trên doanh thu cho bất kỳ tháng nào sau tháng 8/2026, và phát hiện vượt ngưỡng 65% của tháng 8 vẫn không có tháng thứ ba để đối chứng.",
+  "Ba mốc của phụ lục phí DVVH Q3/2026 đang xung đột và chưa giải quyết được: báo cáo T7 nói thủ tục điều chỉnh hoàn tất ngày 05/08/2026 (đã ký phụ lục), trang này dùng mốc chốt giá 24/08/2026, và KTT xác nhận đã ký và phê duyệt ngày 02/11/2026. CHƯA đọc được bản Phụ lục 05 đã ký nên chưa biết đây là một hay nhiều văn bản, ngày ký thật và người ký hai bên.",
+  "Hai tệp danh mục hợp đồng 2025–2026 đính kèm email 27/11 — CHƯA mở. Vì vậy chưa biết danh mục gồm bao nhiêu hợp đồng, tổng giá trị bao nhiêu, và có hợp đồng nào của Omni đang phát sinh nghĩa vụ bị bỏ ngoài danh mục hay không — tức chưa lượng hóa được rủi ro của hạn 03/12/2026.",
+  "Số tiền thuế GTGT kỳ T7–T9/2026 (khoảng 4,3 tỷ đ) và TNDN tạm tính Q3/2026 (khoảng 2 tỷ đ) là số GIA HẠN DỰ KIẾN do báo cáo T7 nêu từ tháng 8, không phải số quyết toán. Số phải nộp thực tế vào 21/12 và 30/12/2026 có thể khác, và không có báo cáo nào sau đó để cập nhật.",
+  "Tình trạng sổ tiết kiệm 5 tỷ đ đáo hạn 15/11/2026 (lãi dự kiến 201 triệu đ) — chưa biết đã tái tục hay đã rút, và lãi thực nhận là bao nhiêu. Ba sổ kỳ hạn 1 tháng đáo hạn 19/8, 22/8 và 27/8/2026 cũng không có thông tin về sau.",
+  "Chủ trương gửi tiết kiệm phần thuế được gia hạn để hưởng lãi (dự kiến khoảng 94 triệu đ) — chỉ có trong diễn giải của báo cáo T7, chưa có chứng từ nào xác nhận đã thực hiện.",
+  "Phụ lục 01 của Ma trận phân quyền phê duyệt ban hành 06/11 — CHƯA mở. Vì vậy chưa biết ngưỡng phê duyệt theo giá trị, nên chưa kết luận được khoản thanh toán thuế 2.000.000.000 đ (cảnh báo #21) có vượt thẩm quyền của cấp đã phê duyệt hay không.",
+  "Phạm vi luồng phê duyệt thanh toán thuế trước ngày 02/11/2026 — chưa xác định được. KTT nói sẽ đổi luồng 'từ lần thanh toán các khoản thuế tiếp theo', hàm ý luồng cũ cũng không qua PTGĐ TT, nhưng chưa có danh sách các khoản thuế đã nộp theo luồng cũ.",
+  "Dự thảo Phụ lục số 06 điều chỉnh phí DVVH Q4/2026, tệp đính kèm email ngân sách ngày 26/10 (sheet phí DVVH sau điều chỉnh), và nội dung chi tiết của Bảng kiểm tuân thủ tháng 10 cùng hai báo cáo giao ban tháng 11 — tất cả vẫn CHƯA mở hoặc chưa đọc được. Nội dung giao ban nằm sau một đường dẫn tài liệu.",
+  "Pháp nhân có nghĩa vụ thanh toán khoản phí môi giới 129.883.612 đ trước VAT — vẫn chưa kết luận được, vì công văn gửi tới pháp nhân phía CĐT là bên ký hợp đồng tư vấn và Omni chỉ nhận CC.",
+  "Kênh phát hành báo cáo mà TCKT thực tế đang dùng — chưa xác định được. Ba kênh kiểm tra được là hộp thư Outlook, thư mục Drive 09 TCKT và Teams; báo cáo T7 không đi qua kênh nào trong ba kênh đó vào thời điểm phát hành. Vì vậy mọi kết luận 'chưa nhận' của trang này là theo KÊNH QUAN SÁT ĐƯỢC, và có thể lệch theo cả hai hướng so với số báo cáo thực sự đã phát hành.",
+  "Các cảnh báo đỏ tồn đọng #1–#7 không có dữ liệu mới trong kỳ để cập nhật trạng thái đóng/mở, ngoài một mắt nối: khoản góp vốn 2,2 tỷ đ ngày 05/08/2026 được báo cáo T7 nói là theo dõi riêng để xử lý khoản Chủ tịch cho Omni vay.",
+  "Điểm rủi ro gộp 195/90 CHƯA được tái tính: Đăng ký rủi ro nguồn vẫn là bản 202606, nên con số này không phản ánh các mục #12–#23."
  ],
- "legal": "Bốn nội dung cần lưu ý pháp lý trong kỳ, trong đó nội dung nặng nhất của kỳ trước đã nhẹ đi. (a) Cơ chế chốt số liệu bằng im lặng: rủi ro này đã KHÔNG hiện thực hóa — phía CĐT phản hồi ngày 02/11, hai ngày sau mốc 31/10 — nên không còn câu hỏi về giá trị pháp lý của “mặc nhiên đồng thuận” cho điều chỉnh 11.142.346.998 đ. Thay vào đó cần ý kiến pháp chế về tình trạng hiện tại: phí DVVH Q4 chưa có Phụ lục 06 ký, trong khi chính KTT xác định phụ lục này là cơ sở pháp lý để thanh toán, và hai điểm bất đồng còn mở gồm thẩm quyền quyết định cơ chế giữ lại 10% ngân sách cộng thuế TNDN (CĐT đề nghị phải có quyết định cấp Tập đoàn) và tỷ lệ phân bổ chi phí khối Back. Cần xác định hệ quả nếu Omni tiếp tục xuất hóa đơn và nhận thanh toán Q4 trước khi Phụ lục 06 được ký. (b) Việc xuất hóa đơn phí DVVH tháng 10 theo số liệu đã biết trước là sẽ bị điều chỉnh giảm, rồi bù vào tháng 11 và 12, nay thêm điều kiện hậu kiểm do CĐT nêu: cần ý kiến thuế về hình thức điều chỉnh hóa đơn GTGT, thời điểm ghi nhận doanh thu đúng kỳ, và cách xử lý nếu hậu kiểm cho ra số khác lần thứ hai. (c) Phí môi giới BĐS: đối tác đã phát công văn đòi nợ lần thứ hai ngày 04/11 với hóa đơn cụ thể 45.311.596 đ, trong khi điều kiện hồ sơ theo Điều 3.2 (bằng chứng giới thiệu khách trong thời hạn hợp đồng còn hiệu lực — hợp đồng thuê ký trước hợp đồng môi giới 9 ngày) vẫn chưa được hóa giải, và hồ sơ còn vướng một biên bản thay thế hóa đơn ghi lý do để trống; cần xác định trước nghĩa vụ thanh toán thuộc pháp nhân nào rồi mới trả lời bằng văn bản. (d) Ba nội dung tồn đọng VẪN cần ý kiến chuyên môn ĐỘC LẬP, không phải đơn vị đang làm sổ sách cho công ty: mọi điều chỉnh hồi tố chi phí H1 nếu còn được nêu lại; khoản 20 tỷ đ cho một cá nhân vay — bản chất kế toán, bản chất thuế và thẩm quyền phê duyệt; và vốn điều lệ chưa góp đủ (thiếu 6,57 tỷ đ) cùng mô hình chi hộ CĐT chưa có hợp đồng ủy quyền. Ma trận phân quyền phê duyệt ban hành 06/11 có thể liên quan tới nội dung thẩm quyền nêu trên, nhưng chỉ xác định được sau khi đối chiếu Phụ lục 01.",
+ "legal": "Năm nội dung cần lưu ý pháp lý trong kỳ, trong đó hai nội dung mới đều liên quan tới hiệu lực của sự im lặng và tới trình tự phê duyệt chi. (a) Cơ chế chốt số bằng im lặng tái xuất từ phía nội bộ: email P.TCKT ngày 27/11/2026 ấn định nếu không phản hồi trước 03/12/2026 thì danh mục hợp đồng hiện có 'được xem là đã được các Bộ phận/Phòng ban xác nhận đầy đủ, chính xác'. Một xác nhận hình thành từ im lặng, không có văn bản đối chiếu của bên xác nhận, là loại căn cứ yếu khi phát sinh tranh chấp về khối lượng hoặc đơn giá; cần phản hồi bằng văn bản dù không có chỉnh sửa, để thay im lặng bằng một mốc có chữ ký. (b) Thông báo tạm dừng thanh toán với hợp đồng ngoài danh mục: nếu hợp đồng đã ký và đã nhận dịch vụ, việc tạm dừng thanh toán vì lý do nội bộ không làm mất nghĩa vụ của Omni với nhà cung cấp, chỉ chuyển rủi ro chậm trả và tranh chấp sang Omni; cần rà soát để không có hợp đồng đang phát sinh nghĩa vụ nào bị bỏ ngoài danh mục. (c) Trình tự phê duyệt một khoản chi 2.000.000.000 đ: hồ sơ phê duyệt được hoàn tất sau khi tiền đã chuyển, và được mô tả là để người phê duyệt tiếp theo 'có căn cứ ký duyệt'. Về nghĩa vụ thuế thì không có vi phạm vì đã nộp đúng hạn đúng số, nhưng về nội bộ thì đây là chứng từ phê duyệt lập sau sự kiện, cần được ghi nhận đúng bản chất trong hồ sơ thay vì ghi như phê duyệt trước. (d) Phí DVVH Q3/2026 40.253.699.290 đ trước VAT đã có xác nhận ký Phụ lục 05 nhưng chưa quan sát được bản ký, và nay xuất hiện thêm một mốc 05/08/2026 không khớp với mốc 24/08 và 02/11 — khi chưa xác định được văn bản nào là căn cứ, cơ sở pháp lý cho khoản doanh thu lớn nhất năm vẫn chưa đóng. (e) Gia hạn thuế theo Nghị định số 245/2026/NĐ-CP ngày 27/6/2026 đã được cơ quan thuế chấp thuận; cần giữ bản công văn chấp thuận trong hồ sơ vì hai mốc 21/12/2026 và 30/12/2026 là căn cứ duy nhất để không bị tính chậm nộp.",
  "appendix": {
   "title": "Dự thảo văn bản yêu cầu TCKT giải trình",
-  "intro": "Soạn từ kỳ tháng 7 để yêu cầu TCKT giải trình khoản cho vay 20 tỷ đ và các giao dịch liên quan; đến ngày chốt 15/11/2026 vẫn CHƯA quan sát được văn bản này đã phát hành hay có phản hồi — đã treo hơn ba tháng. Giữ nguyên để phát hành. Đề xuất gửi trực tiếp Kế toán trưởng, CC Tổng Giám đốc, và gộp cùng các yêu cầu giải trình đang quá hạn 53 ngày nêu ở phần hành động. Bổ sung một mục nữa vào danh sách đề nghị: đối chiếu Phụ lục 01 của Ma trận phân quyền phê duyệt ban hành 06/11/2026 với các giao dịch nêu trong văn bản này, để xác định thẩm quyền phê duyệt đáng lẽ phải áp dụng.",
+  "intro": "Soạn từ kỳ tháng 7 để yêu cầu TCKT giải trình khoản cho vay 20 tỷ đ và các giao dịch liên quan; đến ngày chốt 01/12/2026 vẫn chưa xác nhận được văn bản này đã được phát hành chính thức hay chưa, nên mốc hạn 23/09/2026 nay đã quá 69 ngày mà chưa loại trừ được khả năng chính văn bản yêu cầu chưa tồn tại. Kỳ này dự thảo cần bổ sung hai nội dung mới: luồng phê duyệt thực tế của các khoản thanh toán thuế năm 2026 (cảnh báo #21) và kênh phát hành năm báo cáo cam kết (cảnh báo #20).",
   "body": [
    {
     "p": "Kính gửi: Kế toán trưởng",
